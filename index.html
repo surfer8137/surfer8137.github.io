@@ -7,17 +7,21 @@
 <meta name="description" content="Ángel Sánchez García — Software Engineer &amp; Researcher, PhD in Health and Wellbeing Technologies, BDSLab · ITACA (UPV). Software engineering for research and industry: European projects, health data quality, data integrity, trustworthy clinical AI and mobile health applications.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=fba7c45c">
 <link rel="icon" href="data:,">
 </head>
 <body>
 
 <a class="skip-link" href="#main">Skip to content</a>
 
-<header class="site-header" id="top">
+<header class="site-header">
   <nav class="nav container">
     <a class="brand" href="#top">A<span>.</span>S<span>.</span>G<span>.</span></a>
+    <div class="lang-switch" role="group" aria-label="Idioma / Language" hidden>
+      <button type="button" data-lang="es" lang="es" aria-label="Español" translate="no">ES</button>
+      <button type="button" data-lang="en" lang="en" aria-label="English" translate="no">EN</button>
+    </div>
     <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -26,7 +30,6 @@
       <li><a href="#experience">Experience</a></li>
       <li><a href="#education">Education</a></li>
       <li><a href="#skills">Skills</a></li>
-      <li><a href="#projects">Projects</a></li>
       <li><a href="#publications">Publications</a></li>
       <li><a href="#contact" class="nav-cta">Contact</a></li>
     </ul>
@@ -39,7 +42,7 @@
     <div class="hero-text">
       <p class="eyebrow">Barcelona, Spain</p>
       <h1>Ángel Sánchez García</h1>
-      <p class="hero-role">Software Engineer &amp; Researcher · PhD in Health and Wellbeing Technologies · <strong>BDSLab · ITACA (UPV)</strong></p>
+      <p class="hero-role">Software Engineer &amp; Researcher<br>PhD in Health and Wellbeing Technologies<br><strong>BDSLab · ITACA (UPV)</strong></p>
       <p class="hero-summary">
         Software engineer specialising in designing and building software for research and industry —
         from European R&amp;D projects to mobile health applications — with 7+ years of experience
@@ -55,9 +58,9 @@
     </div>
   </section>
 
-  <section class="section" id="about">
+  <section class="section section-alt" id="about">
     <div class="container">
-      <h2 class="section-title"><span class="tag">01</span>About</h2>
+      <h2 class="section-title">About</h2>
       <div class="about-grid">
         <p class="about-text">
           I'm a Computer Science graduate from the Universitat Politècnica de València (UPV),
@@ -81,16 +84,16 @@
         <ul class="about-facts">
           <li><span>7+</span>years of experience</li>
           <li><span>PhD</span>Cum Laude · UPV, 2026</li>
-          <li><span>10</span>publications · 140+ citations</li>
+          <li><span>16</span>publications and conference contributions · 230 citations</li>
           <li><span>8</span>R&amp;D &amp; industry projects</li>
         </ul>
       </div>
     </div>
   </section>
 
-  <section class="section section-alt" id="experience">
+  <section class="section" id="experience">
     <div class="container">
-      <h2 class="section-title"><span class="tag">02</span>Experience</h2>
+      <h2 class="section-title">Experience</h2>
       <ol class="timeline">
         <li class="timeline-item">
           <div class="timeline-marker"></div>
@@ -102,27 +105,520 @@
             <p class="timeline-org">Biomedical Data Science Lab (BDSLab) · ITACA, UPV — Valencia, Spain</p>
             <p class="timeline-desc">
               Design and development of software for industry-oriented research groups, combining
-              software engineering with applied research.
+              software engineering with applied research. Member of the team responsible for
+              maintaining BDSLab's information systems.
             </p>
-            <ul class="timeline-bullets">
-              <li>Built <strong>DIALCOA</strong>, a data-quality and integrity assessment system for pharmaceutical manufacturing, validated in a real CMO under EU-GMP standards; developed its Ethereum-based blockchain layer to guarantee data originality and tamper-evident traceability (SPuMoNI, CHIST-ERA).</li>
-              <li>Developed a regulatory-aware digital quality-control system for hospital pharmacy compounding, with Ethereum-backed data originality, deployed and validated at Hospital Dr. Peset, Valencia (<strong>MagicA</strong>).</li>
-              <li>Building a data quality, utility and organisational-maturity labelling tool for the European Health Data Space, EHDS Article 78 (<strong>QUANTUM</strong>, European Commission).</li>
-              <li>Developing <strong>ShinAI-Agent</strong>, a robustness, fairness and dataset-shift monitoring framework for trustworthy clinical AI aligned with the EU AI Act (KINEMAI).</li>
-              <li>Integrated <strong>DeepEMC2</strong>, a predictive AI model for prioritising medical emergency calls to 112, into Omda's CoordCom platform within the infrastructure of the Valencian Emergency Medical Service (SES-CV, GVA).</li>
-              <li>Developed the Android app of <strong>lalaby</strong>, including the whole smartphone-sensing layer to monitor quality of life alongside integrated questionnaires, deployed in Lalaby Lung (100 patients with advanced lung cancer), Lalaby Glioblastoma (20 patients) and Lalaby ruralLife (500 older adults in rural areas).</li>
-              <li>Co-developed <strong>diti</strong>, a cross-platform (iOS &amp; Android) React Native / Expo app with custom native modules for passive sensing and questionnaires, for the HORUS project on urban built environments and non-communicable diseases (Horizon Europe).</li>
-              <li>Member of the team responsible for maintaining BDSLab's information systems.</li>
-            </ul>
+            <div class="systems" id="projects">
+              <div class="systems-layout">
+              <ul class="systems-nav" aria-label="Systems">
+                <li><a href="#spumoni"><strong>SPuMoNI</strong><span>Data integrity in pharmaceutical manufacturing</span></a></li>
+                <li><a href="#magica"><strong>MagicA</strong><span>Quality control in hospital pharmacy compounding</span></a></li>
+                <li><a href="#copidia"><strong>COPIDIA</strong><span>Reusable core for assessing data integrity</span></a></li>
+                <li><a href="#quantum"><strong>QUANTUM</strong><span>Quality and utility labels for health data</span></a></li>
+                <li><a href="#kinemai"><strong>KINEMAI</strong><span>Monitoring clinical AI and dataset shift</span></a></li>
+                <li><a href="#deepemc2"><strong>DeepEMC2</strong><span>AI integration to prioritise 112 calls</span></a></li>
+                <li><a href="#lalaby"><strong>lalaby</strong><span>24/7 quality-of-life monitoring by phone</span></a></li>
+                <li><a href="#diti"><strong>diti</strong><span>iOS and Android app for urban health research</span></a></li>
+                <li><a href="#agri-food"><strong>Agri-food</strong><span>Soil-moisture prediction to optimise irrigation</span></a></li>
+                <li><a href="#infrastructure"><strong>Infrastructure</strong><span>Servers, CI/CD, storage and GPU computing</span></a></li>
+              </ul>
+              <div class="systems-panels">
+              <article class="system" id="spumoni">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>SPuMoNI</h4>
+                  <span class="project-tag">CHIST-ERA · AEI · 2019–2022</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="Sensor, MES and POMS data are unified in a proxy database and scored against nine ALCOA+ principles. Selected evidence is registered on a private Ethereum network. Users log in through Active Directory to view the web dashboard.">
+<g><rect class="n" x="12" y="12" width="116" height="52" rx="10"/><text class="t" x="70.0" y="35.0" text-anchor="middle">Sensors</text><text class="s" x="70.0" y="53.0" text-anchor="middle">PLC / SCADA</text></g><path class="e" pathLength="1" d="M70,64 C70,84 160,76 160,94" data-draw="0.9 1.2"/><circle class="k" r="5" data-flow="1.08 1.5" data-path="M70,64 C70,84 160,76 160,94"/><circle class="k" r="5" data-flow="1.4 1.9" data-path="M70,64 C70,84 160,76 160,94"/>
+<g data-in="0.15 0.5"><rect class="n" x="142" y="12" width="116" height="52" rx="10"/><text class="t" x="200.0" y="35.0" text-anchor="middle">MES</text><text class="s" x="200.0" y="53.0" text-anchor="middle">batch records</text></g><path class="e" pathLength="1" d="M200,64 C200,84 200,76 200,90" data-draw="1.0 1.3"/><circle class="k" r="5" data-flow="1.18 1.6" data-path="M200,64 C200,84 200,76 200,90"/><circle class="k" r="5" data-flow="1.5 2.0" data-path="M200,64 C200,84 200,76 200,90"/>
+<g data-in="0.3 0.65"><rect class="n" x="272" y="12" width="116" height="52" rx="10"/><text class="t" x="330.0" y="35.0" text-anchor="middle">POMS</text><text class="s" x="330.0" y="53.0" text-anchor="middle">operations</text></g><path class="e" pathLength="1" d="M330,64 C330,84 240,76 240,94" data-draw="1.1 1.4"/><circle class="k" r="5" data-flow="1.28 1.7" data-path="M330,64 C330,84 240,76 240,94"/><circle class="k" r="5" data-flow="1.5999999999999999 2.1" data-path="M330,64 C330,84 240,76 240,94"/>
+<g data-in="1.1 1.45"><path class="n" d="M128,96 v30 a72.0,8 0 0 0 144,0 v-30"/><ellipse class="n" cx="200.0" cy="96" rx="72.0" ry="8"/><text class="t" x="200.0" y="121.0" text-anchor="middle">Proxy database</text></g><path class="e" pathLength="1" d="M200,134 V156" data-draw="2 2.15"/><circle class="k" r="5" data-flow="2.09 2.3" data-path="M200,134 V156"/>
+<g data-in="2.1 2.45"><rect class="n" x="12" y="156" width="376" height="118" rx="10"/><text class="t" x="26" y="177" text-anchor="start">ALCOA+ scores, 0 to 100</text></g>
+<g data-in="2.2 2.55"><rect class="as" x="34" y="188" width="20" height="56" rx="4"/><text class="t" x="44" y="263" text-anchor="middle">A</text></g><rect class="a" x="34" y="191" width="20" height="53" rx="4" data-grow="2.35 2.75 y"/>
+<g data-in="2.24 2.59"><rect class="as" x="73" y="188" width="20" height="56" rx="4"/><text class="t" x="83" y="263" text-anchor="middle">L</text></g><rect class="a" x="73" y="199" width="20" height="45" rx="4" data-grow="2.41 2.77 y"/>
+<g data-in="2.28 2.63"><rect class="as" x="112" y="188" width="20" height="56" rx="4"/><text class="t" x="122" y="263" text-anchor="middle">C</text></g><rect class="sg" x="112" y="210" width="20" height="34" rx="4" data-grow="2.47 2.79 y"/>
+<g data-in="2.32 2.67"><rect class="as" x="151" y="188" width="20" height="56" rx="4"/><text class="t" x="161" y="263" text-anchor="middle">O</text></g><rect class="a" x="151" y="188" width="20" height="56" rx="4" data-grow="2.53 2.81 y"/>
+<g data-in="2.36 2.71"><rect class="as" x="190" y="188" width="20" height="56" rx="4"/><text class="t" x="200" y="263" text-anchor="middle">A</text></g><rect class="a" x="190" y="195" width="20" height="49" rx="4" data-grow="2.59 2.83 y"/>
+<g data-in="2.4 2.75"><rect class="as" x="229" y="188" width="20" height="56" rx="4"/><text class="t" x="239" y="263" text-anchor="middle">C</text></g><rect class="a" x="229" y="204" width="20" height="40" rx="4" data-grow="2.65 2.85 y"/>
+<g data-in="2.44 2.79"><rect class="as" x="268" y="188" width="20" height="56" rx="4"/><text class="t" x="278" y="263" text-anchor="middle">C</text></g><rect class="a" x="268" y="192" width="20" height="52" rx="4" data-grow="2.71 2.87 y"/>
+<g data-in="2.48 2.83"><rect class="as" x="307" y="188" width="20" height="56" rx="4"/><text class="t" x="317" y="263" text-anchor="middle">E</text></g><rect class="a" x="307" y="190" width="20" height="54" rx="4" data-grow="2.77 2.89 y"/>
+<g data-in="2.52 2.87"><rect class="as" x="346" y="188" width="20" height="56" rx="4"/><text class="t" x="356" y="263" text-anchor="middle">A</text></g><rect class="a" x="346" y="196" width="20" height="48" rx="4" data-grow="2.83 2.91 y"/><path class="e" pathLength="1" d="M70,274 V298" data-draw="3 3.15"/><circle class="k" r="5" data-flow="3.09 3.3" data-path="M70,274 V298"/>
+<g data-in="3.1 3.45"><rect class="n" x="12" y="298" width="116" height="130" rx="10"/><text class="t" x="70" y="324" text-anchor="middle">Private</text><text class="t" x="70" y="342" text-anchor="middle">Ethereum</text></g>
+<g data-in="3.25 3.45"><rect class="as" x="24" y="372" width="24" height="24" rx="6"/><path class="i" d="M32,384.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M48,384.0 H58" data-draw="3.47 3.62"/>
+<g data-in="3.47 3.67"><rect class="as" x="58" y="372" width="24" height="24" rx="6"/><path class="i" d="M66,384.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M82,384.0 H92" data-draw="3.69 3.84"/>
+<g data-in="3.69 3.89"><rect class="as" x="92" y="372" width="24" height="24" rx="6"/><path class="i" d="M100,384.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M265,274 V298" data-draw="5 5.15"/><circle class="k" r="5" data-flow="5.09 5.3" data-path="M265,274 V298"/>
+<g data-in="4 4.35"><rect class="n" x="142" y="298" width="246" height="60" rx="10"/><text class="t" x="154" y="319" text-anchor="start">Web dashboard</text></g>
+<g data-in="4.05 4.4"><rect class="n" x="142" y="384" width="84" height="44" rx="10"/><text class="t" x="184.0" y="411.0" text-anchor="middle">User</text></g>
+<g data-in="4.15 4.5"><rect class="n" x="246" y="384" width="142" height="44" rx="10"/><text class="t" x="317.0" y="411.0" text-anchor="middle">Active Directory</text></g><path class="e" pathLength="1" d="M184,384 V358" data-draw="4.25 4.4"/><circle class="k" r="5" data-flow="4.34 4.55" data-path="M184,384 V358"/><path class="e" pathLength="1" d="M280,358 V384" data-draw="4.45 4.58"/><circle class="k" r="5" data-flow="4.53 4.72" data-path="M280,358 V384"/><path class="e" pathLength="1" d="M354,384 V358" data-draw="4.65 4.79"/><circle class="k" r="5" data-flow="4.73 4.92" data-path="M354,384 V358"/>
+<g data-in="4.75 4.92"><circle class="a" cx="372" cy="314" r="10"/><path class="ck" d="M367.500,314 l3.500,3.500 l6,-7"/></g><path class="l" pathLength="1" data-draw="5.3 5.9" d="M156,346 L192,339 L228,343 L264,333 L300,337 L336,330 L374,333"/>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Connect</strong><span>Production data comes from sensors, MES and POMS.</span></li>
+                      <li><strong>Unify</strong><span>A proxy database maps every source to one data model.</span></li>
+                      <li><strong>Score</strong><span>DIALCOA rates each batch from 0 to 100 on nine ALCOA+ principles.</span></li>
+                      <li><strong>Register</strong><span>Smart contracts record selected evidence on a private Ethereum network.</span></li>
+                      <li><strong>Log in</strong><span>Users log in to the web application through Active Directory.</span></li>
+                      <li><strong>Review</strong><span>They see batch results and how the scores change over time.</span></li>
+                    </ol>
+                </div>
+                <h5 class="system-sub">GAMP 5 documentation and validation</h5>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="GAMP 5 V-model. User requirements, functional, configuration and design specifications are each linked to their tests: PQ, OQ, IQ and integration. An ISO 14971 risk analysis connects to design and testing. The system is then deployed and qualified at the CMO.">
+<g><rect class="n" x="12" y="16" width="112" height="50" rx="10"/><text class="t" x="68.0" y="38.0" text-anchor="middle">UR</text><text class="s" x="68.0" y="56.0" text-anchor="middle">requirements</text></g>
+<g data-in="4.6 4.95"><rect class="n" x="276" y="16" width="112" height="50" rx="10"/><text class="t" x="332.0" y="38.0" text-anchor="middle">PQ</text><text class="s" x="332.0" y="56.0" text-anchor="middle">intended use</text></g><path class="e tr" d="M124,41 H276" data-in="4.699999999999999 4.949999999999999"/><circle class="k" r="5" data-flow="4.6499999999999995 5.0" data-path="M124,41 H276"/><path class="e" pathLength="1" d="M352,84 V66" data-draw="4.449999999999999 4.6"/><circle class="k" r="5" data-flow="4.54 4.75" data-path="M352,84 V66"/>
+<g data-in="4.8 4.9799999999999995"><circle class="a" cx="380" cy="20" r="10"/><path class="ck" d="M375.5,20 l3.500,3.500 l6,-7"/></g>
+<g data-in="1.05 1.4"><rect class="n" x="32" y="84" width="112" height="50" rx="10"/><text class="t" x="88.0" y="106.0" text-anchor="middle">FS</text><text class="s" x="88.0" y="124.0" text-anchor="middle">functions</text></g><path class="e" pathLength="1" d="M68,66 V84" data-draw="0.9500000000000001 1.12"/><circle class="k" r="5" data-flow="1.06 1.3" data-path="M68,66 V84"/>
+<g data-in="4.3 4.65"><rect class="n" x="256" y="84" width="112" height="50" rx="10"/><text class="t" x="312.0" y="106.0" text-anchor="middle">OQ</text><text class="s" x="312.0" y="124.0" text-anchor="middle">operation</text></g><path class="e tr" d="M144,109 H256" data-in="4.3999999999999995 4.6499999999999995"/><circle class="k" r="5" data-flow="4.35 4.7" data-path="M144,109 H256"/><path class="e" pathLength="1" d="M332,152 V134" data-draw="4.1499999999999995 4.3"/><circle class="k" r="5" data-flow="4.24 4.45" data-path="M332,152 V134"/>
+<g data-in="4.5 4.68"><circle class="a" cx="360" cy="88" r="10"/><path class="ck" d="M355.5,88 l3.500,3.500 l6,-7"/></g>
+<g data-in="1.3 1.65"><rect class="n" x="52" y="152" width="112" height="50" rx="10"/><text class="t" x="108.0" y="174.0" text-anchor="middle">CS</text><text class="s" x="108.0" y="192.0" text-anchor="middle">configuration</text></g><path class="e" pathLength="1" d="M88,134 V152" data-draw="1.2 1.38"/><circle class="k" r="5" data-flow="1.3 1.55" data-path="M88,134 V152"/>
+<g data-in="4.0 4.35"><rect class="n" x="236" y="152" width="112" height="50" rx="10"/><text class="t" x="292.0" y="174.0" text-anchor="middle">IQ</text><text class="s" x="292.0" y="192.0" text-anchor="middle">installation</text></g><path class="e tr" d="M164,177 H236" data-in="4.1 4.35"/><circle class="k" r="5" data-flow="4.05 4.4" data-path="M164,177 H236"/><path class="e" pathLength="1" d="M312,220 V202" data-draw="3.85 4.0"/><circle class="k" r="5" data-flow="3.94 4.15" data-path="M312,220 V202"/>
+<g data-in="4.2 4.38"><circle class="a" cx="340" cy="156" r="10"/><path class="ck" d="M335.5,156 l3.500,3.500 l6,-7"/></g>
+<g data-in="1.55 1.9"><rect class="n" x="72" y="220" width="112" height="50" rx="10"/><text class="t" x="128.0" y="242.0" text-anchor="middle">DS</text><text class="s" x="128.0" y="260.0" text-anchor="middle">design</text></g><path class="e" pathLength="1" d="M108,202 V220" data-draw="1.45 1.62"/><circle class="k" r="5" data-flow="1.55 1.8" data-path="M108,202 V220"/>
+<g data-in="3.4 3.75"><rect class="n" x="216" y="220" width="112" height="50" rx="10"/><text class="t" x="272.0" y="242.0" text-anchor="middle">Integration</text><text class="s" x="272.0" y="260.0" text-anchor="middle">tests</text></g><path class="e tr" d="M184,245 H216" data-in="3.5 3.75"/><circle class="k" r="5" data-flow="3.4499999999999997 3.8" data-path="M184,245 H216"/><path class="e" pathLength="1" d="M164,270 V292" data-draw="3 3.15"/><circle class="k" r="5" data-flow="3.09 3.3" data-path="M164,270 V292"/>
+<g data-in="3.1 3.45"><rect class="n" x="144" y="292" width="112" height="38" rx="10"/><text class="t" x="200.0" y="316.0" text-anchor="middle">Software</text></g><path class="e" pathLength="1" d="M236,292 V270" data-draw="3.3 3.45"/><circle class="k" r="5" data-flow="3.39 3.6" data-path="M236,292 V270"/>
+<g data-in="2.05 2.4"><rect class="as" x="12" y="346" width="356" height="36" rx="8"/><text class="t" x="190" y="369" text-anchor="middle">Risk analysis (ISO 14971)</text></g><path class="e" pathLength="1" d="M40,346 V245 H72" data-draw="2.3 2.6"/><circle class="k" r="5" data-flow="2.48 2.9" data-path="M40,346 V245 H72"/><path class="e" pathLength="1" d="M350,346 V245 H328" data-draw="3.55 3.75"/><circle class="k" r="5" data-flow="3.67 3.95" data-path="M350,346 V245 H328"/><path class="e" pathLength="1" d="M380,66 V394" data-draw="5 5.2"/><circle class="k" r="5" data-flow="5.12 5.4" data-path="M380,66 V394"/>
+<g data-in="5.25 5.6"><rect class="a" x="12" y="394" width="376" height="38" rx="10"/><text class="w" x="200" y="418" text-anchor="middle">Deployed and qualified at the CMO</text></g>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Require</strong><span>Early prototypes (MVPs) helped define the user requirements (UR).</span></li>
+                      <li><strong>Specify</strong><span>FS, CS and DS document its functions, configuration and design.</span></li>
+                      <li><strong>Control risk</strong><span>In parallel, an ISO 14971-aligned analysis links risks to design and tests.</span></li>
+                      <li><strong>Build and test</strong><span>Integration tests check the software against its design.</span></li>
+                      <li><strong>Qualify</strong><span>IQ checks installation, OQ functions and PQ intended use. All these tests met their criteria.</span></li>
+                      <li><strong>Release</strong><span>DIALCOA was qualified at the CMO, with full traceability.</span></li>
+                    </ol>
+                </div>
+                  </div>
+                <p class="system-desc">Built <strong>DIALCOA</strong>, a data-quality and integrity assessment system for pharmaceutical manufacturing, validated in a real CMO under EU-GMP standards; developed its Ethereum-based blockchain layer to guarantee data originality and tamper-evident traceability (SPuMoNI, CHIST-ERA). Also integrated user login with Active Directory.</p>
+                <div class="system-links">
+                    <a class="project-link" href="https://www.chistera.eu/projects/spumoni" target="_blank" rel="noopener">Project website ↗</a>
+                    <a class="project-link" href="https://doi.org/10.1016/j.bdr.2020.100172" target="_blank" rel="noopener">Paper: Big Data Research (2021) ↗</a>
+                    <a class="project-link" href="https://doi.org/10.1007/s12247-023-09748-z" target="_blank" rel="noopener">Paper: J. Pharm. Innovation (2023) ↗</a>
+                  </div>
+              </article>
+
+              <article class="system" id="magica">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>MagicA</h4>
+                  <span class="project-tag">AEI · 2023–2024</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="Floor plan with supervision, storeroom, laboratory and dispensing. Each space has a screen connected to the same MagicA system as the preparation moves between them. All records join one audit trail, followed by ALCOA+ assessment and Ethereum.">
+<rect class="n" x="12" y="12" width="376" height="286" rx="6"/><rect class="as" x="13" y="13" width="186" height="141" rx="5" data-in="0.1 0.4"/><rect class="as" x="201" y="13" width="186" height="141" rx="5" data-in="1.55 1.8"/><rect class="as" x="201" y="156" width="186" height="141" rx="5" data-in="2.55 2.8"/><rect class="as" x="13" y="156" width="186" height="141" rx="5" data-in="3.55 3.8"/><path class="wl" d="M200,12 V56 M200,84 V226 M200,254 V298 M12,155 H368"/><path class="e tr" d="M100,70 H300" data-in="1 1.25"/><circle class="k ks" r="5" data-flow="1.05 1.6" data-path="M100,70 H300"/><path class="e tr" d="M300,70 H379 V240 H300" data-in="2 2.25"/><circle class="k ks" r="5" data-flow="2.05 2.6" data-path="M300,70 H379 V240 H300"/><path class="e tr" d="M300,240 H100" data-in="3 3.25"/><circle class="k ks" r="5" data-flow="3.05 3.6" data-path="M300,240 H100"/><text class="t" x="26" y="36" text-anchor="start">Supervision</text><text class="s" x="26" y="54" text-anchor="start">procedure (PNT)</text><text class="t" x="214" y="36" text-anchor="start">Storeroom</text><text class="s" x="214" y="54" text-anchor="start">raw materials</text><text class="t" x="214" y="270" text-anchor="start">Laboratory</text><text class="s" x="214" y="288" text-anchor="start">compounding</text><text class="t" x="26" y="270" text-anchor="start">Dispensing</text><text class="s" x="26" y="288" text-anchor="start">to patient or ward</text><path class="e" pathLength="1" d="M74,106 H120 V140 H146" data-draw="0.2 0.35"/><circle class="k" r="5" data-flow="0.25 0.45" data-path="M74,106 H120 V140 H146"/><rect class="n" x="30" y="84" width="44" height="32" rx="5"/><path class="i" pathLength="1" data-draw="0.20 0.35" d="M44,100 l6,6 l11,-12"/><circle class="k" r="5" data-flow="0.4 0.56" data-path="M182,182 V307 H68 V316"/><path class="e" pathLength="1" d="M326,106 H280 V140 H254" data-draw="1.6 1.75"/><circle class="k" r="5" data-flow="1.65 1.85" data-path="M326,106 H280 V140 H254"/><rect class="n" x="326" y="84" width="44" height="32" rx="5"/><path class="i" pathLength="1" data-draw="1.60 1.75" d="M340,100 l6,6 l11,-12"/><circle class="k" r="5" data-flow="1.8 1.96" data-path="M182,182 V307 H68 V316"/><path class="e" pathLength="1" d="M326,206 H280 V172 H254" data-draw="2.6 2.75"/><circle class="k" r="5" data-flow="2.65 2.85" data-path="M326,206 H280 V172 H254"/><rect class="n" x="326" y="196" width="44" height="32" rx="5"/><path class="i" pathLength="1" data-draw="2.60 2.75" d="M340,212 l6,6 l11,-12"/><circle class="k" r="5" data-flow="2.8 2.96" data-path="M182,182 V307 H68 V316"/><path class="e" pathLength="1" d="M74,206 H120 V172 H146" data-draw="3.6 3.75"/><circle class="k" r="5" data-flow="3.65 3.85" data-path="M74,206 H120 V172 H146"/><rect class="n" x="30" y="196" width="44" height="32" rx="5"/><path class="i" pathLength="1" data-draw="3.60 3.75" d="M44,212 l6,6 l11,-12"/><circle class="k" r="5" data-flow="3.8 3.96" data-path="M182,182 V307 H68 V316"/><path class="e" pathLength="1" d="M182,182 V307 H68 V316" data-draw="0.4 0.55"/><rect class="a" x="146" y="128" width="108" height="54" rx="10"/><text class="w" x="200" y="160" text-anchor="middle">MagicA</text>
+<g data-in="0.4 0.6"><rect class="n" x="12" y="316" width="112" height="112" rx="10"/><text class="t" x="68" y="338" text-anchor="middle">Audit trail</text></g>
+<g data-in="0.5 0.59"><rect class="as" x="22" y="348" width="92" height="15" rx="4"/><path class="i" d="M28,355 l3,3.500 l6,-7"/><rect class="a" x="45" y="354" width="60" height="3.5" rx="1.5"/></g>
+<g data-in="1.9 1.99"><rect class="as" x="22" y="367" width="92" height="15" rx="4"/><path class="i" d="M28,374 l3,3.500 l6,-7"/><rect class="a" x="45" y="373" width="60" height="3.5" rx="1.5"/></g>
+<g data-in="2.9 2.99"><rect class="as" x="22" y="386" width="92" height="15" rx="4"/><path class="i" d="M28,393 l3,3.500 l6,-7"/><rect class="a" x="45" y="392" width="60" height="3.5" rx="1.5"/></g>
+<g data-in="3.9 3.99"><rect class="as" x="22" y="405" width="92" height="15" rx="4"/><path class="i" d="M28,412 l3,3.500 l6,-7"/><rect class="a" x="45" y="411" width="60" height="3.5" rx="1.5"/></g><path class="e" pathLength="1" d="M124,372 H144" data-draw="4 4.15"/><circle class="k" r="5" data-flow="4.09 4.3" data-path="M124,372 H144"/>
+<g data-in="4.1 4.45"><rect class="n" x="144" y="316" width="112" height="112" rx="10"/><text class="t" x="200" y="338" text-anchor="middle">ALCOA+</text></g>
+<g data-in="4.25 4.4"><circle class="a" cx="172" cy="361" r="10.5"/><text class="w" x="172" y="365.5" text-anchor="middle">A</text></g>
+<g data-in="4.3 4.45"><circle class="a" cx="200" cy="361" r="10.5"/><text class="w" x="200" y="365.5" text-anchor="middle">L</text></g>
+<g data-in="4.35 4.5"><circle class="a" cx="228" cy="361" r="10.5"/><text class="w" x="228" y="365.5" text-anchor="middle">C</text></g>
+<g data-in="4.4 4.55"><circle class="a" cx="172" cy="386" r="10.5"/><text class="w" x="172" y="390.5" text-anchor="middle">O</text></g>
+<g data-in="4.45 4.6"><circle class="a" cx="200" cy="386" r="10.5"/><text class="w" x="200" y="390.5" text-anchor="middle">A</text></g>
+<g data-in="4.5 4.65"><circle class="a" cx="228" cy="386" r="10.5"/><text class="w" x="228" y="390.5" text-anchor="middle">C</text></g>
+<g data-in="4.55 4.7"><circle class="a" cx="172" cy="411" r="10.5"/><text class="w" x="172" y="415.5" text-anchor="middle">C</text></g>
+<g data-in="4.6 4.75"><circle class="a" cx="200" cy="411" r="10.5"/><text class="w" x="200" y="415.5" text-anchor="middle">E</text></g>
+<g data-in="4.65 4.8"><circle class="a" cx="228" cy="411" r="10.5"/><text class="w" x="228" y="415.5" text-anchor="middle">A</text></g><path class="e" pathLength="1" d="M68,428 V437 H332 V428" data-draw="4.1 4.35"/><circle class="k" r="5" data-flow="4.25 4.6" data-path="M68,428 V437 H332 V428"/>
+<g data-in="4.3 4.65"><rect class="n" x="276" y="316" width="112" height="112" rx="10"/><text class="t" x="332" y="338" text-anchor="middle">Ethereum</text></g>
+<g data-in="4.4 4.6"><rect class="as" x="289" y="368" width="22" height="22" rx="6"/><path class="i" d="M297,379.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M311,379.0 H321" data-draw="4.62 4.77"/>
+<g data-in="4.62 4.82"><rect class="as" x="321" y="368" width="22" height="22" rx="6"/><path class="i" d="M329,379.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M343,379.0 H353" data-draw="4.84 4.99"/>
+<g data-in="4.84 5.04"><rect class="as" x="353" y="368" width="22" height="22" rx="6"/><path class="i" d="M361,379.0 l4,4 l7,-8"/></g>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Define</strong><span>Supervisors define the approved procedure (PNT) for each formulation.</span></li>
+                      <li><strong>Storeroom</strong><span>The raw materials for the preparation are recorded.</span></li>
+                      <li><strong>Laboratory</strong><span>Staff follow the procedure on a touchscreen, and a pharmacist checks the result.</span></li>
+                      <li><strong>Dispensing</strong><span>Delivery to the patient or ward is linked to the preparation.</span></li>
+                      <li><strong>Audit</strong><span>Records from every space are assessed with ALCOA+. Ethereum supports data originality.</span></li>
+                    </ol>
+                </div>
+                  </div>
+                <p class="system-desc">Developed a regulatory-aware digital quality-control system for hospital pharmacy compounding, with Ethereum-backed data originality, deployed and validated at Hospital Dr. Peset, Valencia (<strong>MagicA</strong>).</p>
+                <div class="system-links">
+                    <a class="project-link" href="https://doi.org/10.3233/SHTI250622" target="_blank" rel="noopener">Paper: MIE (2025) ↗</a>
+                  </div>
+              </article>
+
+              <article class="system" id="copidia">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>COPIDIA</h4>
+                  <span class="project-tag">UPV software registry</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="Work from DIALCOA and MagicA is brought together in the COPIDIA core. Data from sensors, reports, alarms and audit trails is standardised, assessed with ALCOA+ metrics and checked for originality with Ethereum. The core can be embedded in quality or data analysis systems.">
+<g><rect class="n" x="12" y="12" width="182" height="50" rx="10"/><text class="t" x="103.0" y="34.0" text-anchor="middle">DIALCOA</text><text class="s" x="103.0" y="52.0" text-anchor="middle">pharma industry</text></g>
+<g data-in="0.15 0.5"><rect class="n" x="206" y="12" width="182" height="50" rx="10"/><text class="t" x="297.0" y="34.0" text-anchor="middle">MagicA</text><text class="s" x="297.0" y="52.0" text-anchor="middle">hospital pharmacy</text></g><path class="e" pathLength="1" d="M103,62 V76 H230 V92" data-draw="0.3 0.57"/><circle class="k" r="5" data-flow="0.46 0.85" data-path="M103,62 V76 H230 V92"/><path class="e" pathLength="1" d="M297,62 V92" data-draw="0.4 0.65"/><circle class="k" r="5" data-flow="0.55 0.9" data-path="M297,62 V92"/>
+<g data-in="0.65 0.95"><rect class="n" x="140" y="92" width="248" height="230" rx="10"/><rect class="hl" x="140" y="92" width="248" height="230" rx="10"/><text class="t" x="264" y="113" text-anchor="middle">COPIDIA core</text></g>
+<g data-in="1.0 1.35"><rect class="n" x="12" y="100" width="104" height="44" rx="10"/><text class="t" x="64.0" y="127.0" text-anchor="middle">Sensors</text></g><path class="e" pathLength="1" d="M116,122 H128 V150 H154" data-draw="1.15 1.4"/><circle class="k" r="5" data-flow="1.25 1.65" data-path="M116,122 H128 V150 H154"/>
+<g data-in="1.1 1.45"><rect class="n" x="12" y="156" width="104" height="44" rx="10"/><text class="t" x="64.0" y="183.0" text-anchor="middle">Reports</text></g><path class="e" pathLength="1" d="M116,178 H128 V150 H154" data-draw="1.25 1.5"/><circle class="k" r="5" data-flow="1.35 1.75" data-path="M116,178 H128 V150 H154"/>
+<g data-in="1.2 1.55"><rect class="n" x="12" y="212" width="104" height="44" rx="10"/><text class="t" x="64.0" y="239.0" text-anchor="middle">Alarms</text></g><path class="e" pathLength="1" d="M116,234 H128 V150 H154" data-draw="1.35 1.6"/><circle class="k" r="5" data-flow="1.45 1.85" data-path="M116,234 H128 V150 H154"/>
+<g data-in="1.3 1.65"><rect class="n" x="12" y="268" width="104" height="44" rx="10"/><text class="t" x="64.0" y="295.0" text-anchor="middle">Audit trails</text></g><path class="e" pathLength="1" d="M116,290 H128 V150 H154" data-draw="1.45 1.7"/><circle class="k" r="5" data-flow="1.55 1.95" data-path="M116,290 H128 V150 H154"/>
+<g data-in="1.5 1.75"><rect class="nb" x="154" y="124" width="220" height="54" rx="8"/><text class="t" x="166" y="156" text-anchor="start">Standard data</text></g><rect class="a" x="306" y="138" width="56" height="6" rx="3" data-grow="1.7 1.85 x"/><rect class="a" x="306" y="149" width="56" height="6" rx="3" data-grow="1.77 1.91 x"/><rect class="a" x="306" y="160" width="56" height="6" rx="3" data-grow="1.84 1.97 x"/><path class="e" pathLength="1" d="M264,178 V190" data-draw="2 2.15"/><circle class="k" r="5" data-flow="2.09 2.3" data-path="M264,178 V190"/>
+<g data-in="2.1 2.35"><rect class="nb" x="154" y="190" width="220" height="54" rx="8"/><text class="t" x="166" y="222" text-anchor="start">ALCOA+ metrics</text></g><rect class="a" x="297.0" y="203" width="5" height="31" rx="1.5" data-grow="2.35 2.55 y"/><rect class="a" x="304.5" y="210" width="5" height="24" rx="1.5" data-grow="2.4 2.59 y"/><rect class="a" x="312.0" y="202" width="5" height="32" rx="1.5" data-grow="2.45 2.63 y"/><rect class="a" x="319.5" y="207" width="5" height="27" rx="1.5" data-grow="2.5 2.67 y"/><rect class="sg" x="327.0" y="214" width="5" height="20" rx="1.5" data-grow="2.55 2.71 y"/><rect class="a" x="334.5" y="205" width="5" height="29" rx="1.5" data-grow="2.6 2.75 y"/><rect class="a" x="342.0" y="200" width="5" height="34" rx="1.5" data-grow="2.65 2.79 y"/><rect class="a" x="349.5" y="208" width="5" height="26" rx="1.5" data-grow="2.7 2.83 y"/><rect class="a" x="357.0" y="203" width="5" height="31" rx="1.5" data-grow="2.75 2.87 y"/><path class="e" pathLength="1" d="M264,244 V256" data-draw="3 3.15"/><circle class="k" r="5" data-flow="3.09 3.3" data-path="M264,244 V256"/>
+<g data-in="3.1 3.35"><rect class="nb" x="154" y="256" width="220" height="54" rx="8"/><text class="t" x="166" y="280" text-anchor="start">Originality</text><text class="s" x="166" y="297" text-anchor="start">Ethereum</text></g>
+<g data-in="3.3 3.5"><rect class="as" x="282" y="270" width="24" height="24" rx="6"/><path class="i" d="M290,282.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M306,282.0 H313" data-draw="3.52 3.67"/>
+<g data-in="3.52 3.72"><rect class="as" x="313" y="270" width="24" height="24" rx="6"/><path class="i" d="M321,282.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M337,282.0 H344" data-draw="3.74 3.89"/>
+<g data-in="3.74 3.94"><rect class="as" x="344" y="270" width="24" height="24" rx="6"/><path class="i" d="M352,282.0 l4,4 l7,-8"/></g><path class="e" pathLength="1" d="M230,322 V338 H103 V354" data-draw="4 4.22"/><circle class="k" r="5" data-flow="4.13 4.45" data-path="M230,322 V338 H103 V354"/><path class="e" pathLength="1" d="M297,322 V354" data-draw="4.1 4.3"/><circle class="k" r="5" data-flow="4.22 4.5" data-path="M297,322 V354"/>
+<g data-in="4.3 4.55"><rect class="n" x="12" y="354" width="182" height="74" rx="10"/><circle class="mu" cx="25" cy="364" r="2.500"/><circle class="mu" cx="34" cy="364" r="2.500"/><circle class="mu" cx="43" cy="364" r="2.500"/><text class="t" x="103" y="386" text-anchor="middle">Quality systems</text></g>
+<g data-in="4.6 4.8"><rect class="a" x="60" y="397" width="86" height="22" rx="6"/><text class="w" x="103" y="412.5" text-anchor="middle">COPIDIA</text></g>
+<g data-in="4.4 4.65"><rect class="n" x="206" y="354" width="182" height="74" rx="10"/><circle class="mu" cx="219" cy="364" r="2.500"/><circle class="mu" cx="228" cy="364" r="2.500"/><circle class="mu" cx="237" cy="364" r="2.500"/><text class="t" x="297" y="386" text-anchor="middle">Data analysis</text></g>
+<g data-in="4.7 4.9"><rect class="a" x="254" y="397" width="86" height="22" rx="6"/><text class="w" x="297" y="412.5" text-anchor="middle">COPIDIA</text></g>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Generalise</strong><span>COPIDIA brings together the work done in DIALCOA and MagicA.</span></li>
+                      <li><strong>Standardise</strong><span>Data from different sources is mapped to one general model.</span></li>
+                      <li><strong>Assess</strong><span>Metrics and rules check data integrity against ALCOA+ principles.</span></li>
+                      <li><strong>Verify</strong><span>Smart contracts on a private Ethereum network verify data originality.</span></li>
+                      <li><strong>Embed</strong><span>It has no interface: it is built into quality or data analysis systems.</span></li>
+                    </ol>
+                </div>
+                </div>
+                <p class="system-desc">After SPuMoNI and MagicA, collaborated on the software registration of <strong>COPIDIA</strong>, a reusable, configurable computing core that assesses pharmaceutical data integrity against ALCOA+ principles.</p>
+                <div class="system-links">
+                    <a class="project-link" href="https://aplicat.upv.es/exploraupv/ficha-tecnologia/patente_software/49350" target="_blank" rel="noopener">UPV software record ↗</a>
+                  </div>
+              </article>
+
+              <article class="system" id="quantum">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>QUANTUM — HealthData@EU</h4>
+                  <span class="project-tag">European Commission · 2024–2026</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="A catalogue lists four datasets and a cursor selects Dataset B. That dataset is assessed in four categories, scored and given a star label exported as RDF and PDF. Organisational maturity is assessed separately and is also represented in RDF.">
+<rect class="n" x="12" y="12" width="232" height="132" rx="10"/><text class="t" x="26" y="35" text-anchor="start">Catalogue</text>
+<g data-in="0.1 0.45"><rect class="as" x="22" y="44" width="212" height="20" rx="5"/><circle class="dot" cx="35" cy="54" r="5"/><text class="s" x="50" y="58.5" text-anchor="start">Dataset A</text></g>
+<g data-in="0.26 0.61"><rect class="as" x="22" y="68" width="212" height="20" rx="5"/><circle class="dot" cx="35" cy="78" r="5"/><text class="s" x="50" y="82.5" text-anchor="start">Dataset B</text></g>
+<g data-in="0.42 0.77"><rect class="as" x="22" y="92" width="212" height="20" rx="5"/><circle class="dot" cx="35" cy="102" r="5"/><text class="s" x="50" y="106.5" text-anchor="start">Dataset C</text></g>
+<g data-in="0.58 0.93"><rect class="as" x="22" y="116" width="212" height="20" rx="5"/><circle class="dot" cx="35" cy="126" r="5"/><text class="s" x="50" y="130.5" text-anchor="start">Dataset D</text></g>
+<g data-in="1.45 1.6"><rect class="a" x="22" y="68" width="212" height="20" rx="5"/><circle class="rw" cx="35" cy="78" r="5"/><text class="w" x="50" y="82.5" text-anchor="start">Dataset B</text><text class="w" x="224" y="82.5" text-anchor="end">Selected</text></g>
+<g data-in="1 1.15">
+<g data-move="1.1 1.42 -70 -44" transform="translate(-70 -44)"><path class="cu" d="M222,124 v17 l4.500,-4 l3.500,7.500 l3.500,-1.600 l-3.500,-7.300 h6 z"/></g></g>
+<g data-in="0.6 0.95"><rect class="n" x="268" y="12" width="120" height="132" rx="10"/><text class="t" x="328.0" y="75.0" text-anchor="middle">Organisation</text><text class="s" x="328.0" y="93.0" text-anchor="middle">maturity</text></g><path class="l" pathLength="1" data-draw="2 2.25" d="M234,78 H256 V160"/><circle class="k ks" r="5" data-flow="2.05 2.45" data-path="M234,78 H256 V160"/>
+<g data-in="2.2 2.55"><rect class="n" x="12" y="160" width="364" height="146" rx="10"/><text class="t" x="26" y="182" text-anchor="start">Dataset B</text><text class="s" x="362" y="182" text-anchor="end">Assessment</text></g>
+<g data-in="2.35 2.7"><text class="s" x="26" y="209" text-anchor="start">Access and provision</text><rect class="as" x="190" y="199" width="25" height="12" rx="3"/><rect class="as" x="219" y="199" width="25" height="12" rx="3"/><rect class="as" x="248" y="199" width="25" height="12" rx="3"/><rect class="as" x="277" y="199" width="25" height="12" rx="3"/><rect class="as" x="306" y="199" width="25" height="12" rx="3"/><rect class="as" x="335" y="199" width="25" height="12" rx="3"/></g><rect class="a" x="190" y="199" width="146" height="12" rx="3" data-grow="3.0 3.4 x"/>
+<g data-in="2.47 2.82"><text class="s" x="26" y="235" text-anchor="start">Coverage</text><rect class="as" x="190" y="225" width="25" height="12" rx="3"/><rect class="as" x="219" y="225" width="25" height="12" rx="3"/><rect class="as" x="248" y="225" width="25" height="12" rx="3"/><rect class="as" x="277" y="225" width="25" height="12" rx="3"/><rect class="as" x="306" y="225" width="25" height="12" rx="3"/><rect class="as" x="335" y="225" width="25" height="12" rx="3"/></g><rect class="a" x="190" y="225" width="105" height="12" rx="3" data-grow="3.15 3.55 x"/>
+<g data-in="2.59 2.94"><text class="s" x="26" y="261" text-anchor="start">Data documentation</text><rect class="as" x="190" y="251" width="25" height="12" rx="3"/><rect class="as" x="219" y="251" width="25" height="12" rx="3"/><rect class="as" x="248" y="251" width="25" height="12" rx="3"/><rect class="as" x="277" y="251" width="25" height="12" rx="3"/><rect class="as" x="306" y="251" width="25" height="12" rx="3"/><rect class="as" x="335" y="251" width="25" height="12" rx="3"/></g><rect class="a" x="190" y="251" width="156" height="12" rx="3" data-grow="3.3 3.7 x"/>
+<g data-in="2.71 3.06"><text class="s" x="26" y="287" text-anchor="start">Technical quality</text><rect class="as" x="190" y="277" width="25" height="12" rx="3"/><rect class="as" x="219" y="277" width="25" height="12" rx="3"/><rect class="as" x="248" y="277" width="25" height="12" rx="3"/><rect class="as" x="277" y="277" width="25" height="12" rx="3"/><rect class="as" x="306" y="277" width="25" height="12" rx="3"/><rect class="as" x="335" y="277" width="25" height="12" rx="3"/></g><rect class="a" x="190" y="277" width="126" height="12" rx="3" data-grow="3.45 3.85 x"/><path class="e" pathLength="1" d="M123,306 V324" data-draw="4 4.15"/><circle class="k" r="5" data-flow="4.09 4.3" data-path="M123,306 V324"/>
+<g data-in="4.1 4.45"><rect class="n" x="12" y="324" width="222" height="104" rx="10"/><text class="t" x="123" y="348" text-anchor="middle">Dataset B label</text><text class="s" x="123" y="366" text-anchor="middle">quality and utility</text></g><polygon class="a" points="55.0,385.0 58.3,393.5 67.4,394.0 60.3,399.7 62.6,408.5 55.0,403.6 47.4,408.5 49.7,399.7 42.6,394.0 51.7,393.5" data-in="4.3 4.45"/><polygon class="a" points="89.0,385.0 92.3,393.5 101.4,394.0 94.3,399.7 96.6,408.5 89.0,403.6 81.4,408.5 83.7,399.7 76.6,394.0 85.7,393.5" data-in="4.4 4.55"/><polygon class="a" points="123.0,385.0 126.3,393.5 135.4,394.0 128.3,399.7 130.6,408.5 123.0,403.6 115.4,408.5 117.7,399.7 110.6,394.0 119.7,393.5" data-in="4.5 4.65"/><polygon class="a" points="157.0,385.0 160.3,393.5 169.4,394.0 162.3,399.7 164.6,408.5 157.0,403.6 149.4,408.5 151.7,399.7 144.6,394.0 153.7,393.5" data-in="4.6 4.75"/><polygon class="as" points="191.0,385.0 194.3,393.5 203.4,394.0 196.3,399.7 198.6,408.5 191.0,403.6 183.4,408.5 185.7,399.7 178.6,394.0 187.7,393.5" data-in="4.7 4.85"/><path class="e" pathLength="1" d="M234,347 H272" data-draw="5 5.2"/><circle class="k" r="5" data-flow="5.12 5.4" data-path="M234,347 H272"/><path class="e" pathLength="1" d="M234,405 H272" data-draw="5.1 5.3"/><circle class="k" r="5" data-flow="5.22 5.5" data-path="M234,405 H272"/>
+<g data-in="5.2 5.55"><rect class="n" x="272" y="324" width="104" height="46" rx="10"/><text class="t" x="324.0" y="352.0" text-anchor="middle">RDF</text></g>
+<g data-in="5.3 5.65"><rect class="n" x="272" y="382" width="104" height="46" rx="10"/><text class="t" x="324.0" y="410.0" text-anchor="middle">PDF</text></g><path class="e" pathLength="1" d="M388,78 H396 V347 H376" data-draw="5.2 5.5"/><circle class="k" r="5" data-flow="5.38 5.8" data-path="M388,78 H396 V347 H376"/>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Browse</strong><span>A catalogue groups an institution's datasets.</span></li>
+                      <li><strong>Select</strong><span>One dataset is selected from the catalogue.</span></li>
+                      <li><strong>Assess</strong><span>The selected dataset is reviewed in four EHDS categories.</span></li>
+                      <li><strong>Score</strong><span>Weighted metrics roll up into dimensions, then categories.</span></li>
+                      <li><strong>Label</strong><span>That dataset gets a star rating that can be traced back to each metric.</span></li>
+                      <li><strong>Share</strong><span>The label is exported as RDF and PDF. Organisational maturity, assessed separately, also has RDF.</span></li>
+                    </ol>
+                </div>
+                  </div>
+                <p class="system-desc">Building a data quality, utility and organisational-maturity labelling tool for the European Health Data Space, EHDS Article 78 (<strong>QUANTUM</strong>, European Commission).</p>
+                <div class="system-links">
+                    <a class="project-link" href="https://quantumproject.eu" target="_blank" rel="noopener">Project website ↗</a>
+                    <a class="project-link" href="https://doi.org/10.1093/eurpub/ckag009" target="_blank" rel="noopener">Paper: Eur. J. Public Health (2026) ↗</a>
+                    <a class="project-link" href="https://github.com/quantum-label/quantum_labelling_tool" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a class="project-link" href="https://doi.org/10.5281/zenodo.14637281" target="_blank" rel="noopener">Zenodo ↗</a>
+                  </div>
+              </article>
+
+              <article class="system" id="kinemai">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>KINEMAI</h4>
+                  <span class="project-tag">AEI · 2024–2026</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="Predictions, ground truth and sensitive variables enter a proxy database, become confusion-matrix counts in an OLAP cube, and any slice feeds performance, fairness and shift panels.">
+<g><rect class="n" x="12" y="14" width="108" height="38" rx="10"/><text class="t" x="66.0" y="38.0" text-anchor="middle">Predictions</text></g><path class="e" pathLength="1" d="M66.0,52 C66.0,76 160,68 160,92" data-draw="0.5 0.8"/><circle class="k" r="5" data-flow="0.68 1.1" data-path="M66.0,52 C66.0,76 160,68 160,92"/>
+<g data-in="0.15 0.5"><rect class="n" x="128" y="14" width="112" height="38" rx="10"/><text class="t" x="184.0" y="38.0" text-anchor="middle">Ground truth</text></g><path class="e" pathLength="1" d="M184.0,52 C184.0,76 200,68 200,92" data-draw="0.6 0.9"/><circle class="k" r="5" data-flow="0.78 1.2000000000000002" data-path="M184.0,52 C184.0,76 200,68 200,92"/>
+<g data-in="0.3 0.65"><rect class="n" x="248" y="14" width="140" height="38" rx="10"/><text class="t" x="318.0" y="38.0" text-anchor="middle">Sensitive variables</text></g><path class="e" pathLength="1" d="M318.0,52 C318.0,76 240,68 240,92" data-draw="0.7 1.0"/><circle class="k" r="5" data-flow="0.88 1.3" data-path="M318.0,52 C318.0,76 240,68 240,92"/>
+<g data-in="0.95 1.3"><path class="n" d="M130,96 v42 a70.0,8 0 0 0 140,0 v-42"/><ellipse class="n" cx="200.0" cy="96" rx="70.0" ry="8"/><text class="t" x="200.0" y="127.0" text-anchor="middle">Proxy database</text></g><path class="e" pathLength="1" d="M270,118 H318 V170" data-draw="1.6 1.9"/><circle class="k" r="5" data-flow="1.78 2.2" data-path="M270,118 H318 V170"/>
+<g data-in="2.0 2.35"><rect class="a" x="272" y="172" width="46" height="46" rx="8"/><text class="w" x="295" y="200" text-anchor="middle">TP</text></g>
+<g data-in="2.12 2.47"><rect class="as" x="322" y="172" width="46" height="46" rx="8"/><text class="t" x="345" y="200" text-anchor="middle">FP</text></g>
+<g data-in="2.24 2.59"><rect class="as" x="272" y="222" width="46" height="46" rx="8"/><text class="t" x="295" y="250" text-anchor="middle">FN</text></g>
+<g data-in="2.36 2.71"><rect class="a" x="322" y="222" width="46" height="46" rx="8"/><text class="w" x="345" y="250" text-anchor="middle">TN</text></g><path class="e" pathLength="1" d="M270,220 H190" data-draw="2.5 2.73"/><circle class="k" r="5" data-flow="2.64 2.95" data-path="M270,220 H190"/>
+<g data-in="2.55 2.95"><polygon class="c1" points="118.0,178.0 141.4,191.5 118.0,205.0 94.6,191.5"/><polygon class="c1" points="94.6,191.5 118.0,205.0 94.6,218.5 71.2,205.0"/><polygon class="c1" points="71.2,205.0 94.6,218.5 71.2,232.0 47.9,218.5"/><polygon class="c1" points="141.4,191.5 164.8,205.0 141.4,218.5 118.0,205.0"/><polygon class="c1" points="118.0,205.0 141.4,218.5 118.0,232.0 94.6,218.5"/><polygon class="c1" points="94.6,218.5 118.0,232.0 94.6,245.5 71.2,232.0"/><polygon class="c1" points="164.8,205.0 188.1,218.5 164.8,232.0 141.4,218.5"/><polygon class="c1" points="141.4,218.5 164.8,232.0 141.4,245.5 118.0,232.0"/><polygon class="c1" points="118.0,232.0 141.4,245.5 118.0,259.0 94.6,245.5"/><polygon class="c2" points="47.9,218.5 71.2,232.0 71.2,259.0 47.9,245.5"/><polygon class="c2" points="47.9,245.5 71.2,259.0 71.2,286.0 47.9,272.5"/><polygon class="c2" points="47.9,272.5 71.2,286.0 71.2,313.0 47.9,299.5"/><polygon class="c2" points="71.2,232.0 94.6,245.5 94.6,272.5 71.2,259.0"/><polygon class="c2" points="71.2,259.0 94.6,272.5 94.6,299.5 71.2,286.0"/><polygon class="c2" points="71.2,286.0 94.6,299.5 94.6,326.5 71.2,313.0"/><polygon class="c2" points="94.6,245.5 118.0,259.0 118.0,286.0 94.6,272.5"/><polygon class="c2" points="94.6,272.5 118.0,286.0 118.0,313.0 94.6,299.5"/><polygon class="c2" points="94.6,299.5 118.0,313.0 118.0,340.0 94.6,326.5"/><polygon class="c3" points="188.1,218.5 164.8,232.0 164.8,259.0 188.1,245.5"/><polygon class="c3" points="188.1,245.5 164.8,259.0 164.8,286.0 188.1,272.5"/><polygon class="c3" points="188.1,272.5 164.8,286.0 164.8,313.0 188.1,299.5"/><polygon class="c3" points="164.8,232.0 141.4,245.5 141.4,272.5 164.8,259.0"/><polygon class="c3" points="164.8,259.0 141.4,272.5 141.4,299.5 164.8,286.0"/><polygon class="c3" points="164.8,286.0 141.4,299.5 141.4,326.5 164.8,313.0"/><polygon class="c3" points="141.4,245.5 118.0,259.0 118.0,286.0 141.4,272.5"/><polygon class="c3" points="141.4,272.5 118.0,286.0 118.0,313.0 141.4,299.5"/><polygon class="c3" points="141.4,299.5 118.0,313.0 118.0,340.0 141.4,326.5"/></g>
+<g data-in="3.05 3.45"><polygon class="ca" points="141.4,191.5 164.8,205.0 141.4,218.5 118.0,205.0"/><polygon class="ca" points="71.2,232.0 94.6,245.5 94.6,272.5 71.2,259.0"/><polygon class="ca" points="118.0,205.0 141.4,218.5 118.0,232.0 94.6,218.5"/><polygon class="ca" points="71.2,259.0 94.6,272.5 94.6,299.5 71.2,286.0"/><polygon class="ca" points="94.6,218.5 118.0,232.0 94.6,245.5 71.2,232.0"/><polygon class="ca" points="71.2,286.0 94.6,299.5 94.6,326.5 71.2,313.0"/></g>
+<g data-in="3.15 3.5"><text class="t" x="272" y="296" text-anchor="start">One slice:</text><text class="s" x="272" y="314" text-anchor="start">month, site, group</text></g><path class="e" pathLength="1" d="M118,341 V354" data-draw="3.9 4.05"/><circle class="k" r="5" data-flow="3.99 4.2" data-path="M118,341 V354"/>
+<g data-in="4.0 4.35"><rect class="n" x="12" y="354" width="120" height="74" rx="10"/><text class="s" x="72" y="372" text-anchor="middle">Performance</text></g>
+<g data-in="4.12 4.47"><rect class="n" x="140" y="354" width="120" height="74" rx="10"/><text class="s" x="200" y="372" text-anchor="middle">Fairness</text></g>
+<g data-in="4.24 4.59"><rect class="n" x="268" y="354" width="120" height="74" rx="10"/><text class="s" x="328" y="372" text-anchor="middle">Shift</text></g><path class="l" pathLength="1" data-draw="4.3 4.9" d="M24,386 C44,384 54,390 72,396 S104,414 120,417"/><rect class="a" x="160" y="388" width="14" height="30" rx="3" data-grow="4.4 4.8 y"/><rect class="a" x="182" y="394" width="14" height="24" rx="3" data-grow="4.48 4.8 y"/><rect class="a" x="204" y="386" width="14" height="32" rx="3" data-grow="4.5600000000000005 4.8 y"/><rect class="sg" x="226" y="402" width="14" height="16" rx="3" data-grow="4.640000000000001 4.8 y"/><path class="l" pathLength="1" data-draw="4.4 4.8" d="M278,418 C300,418 300,384 316,384 S332,418 352,418"/><path class="l ls" pathLength="1" data-draw="4.5 4.9" d="M298,418 C326,418 328,390 344,390 S360,418 378,418"/>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Collect</strong><span>ShinAI-Agent takes predictions, ground truth and sensitive variables from a clinical AI system.</span></li>
+                      <li><strong>Standardise</strong><span>A proxy database gives different models the same structure.</span></li>
+                      <li><strong>Store the basics</strong><span>Each case becomes a TP, FP, FN or TN in an OLAP cube.</span></li>
+                      <li><strong>Slice</strong><span>Pick a period, site or patient group, and the metrics are computed on demand.</span></li>
+                      <li><strong>Supervise</strong><span>A dashboard shows the AI supervisor performance, fairness and dataset shift.</span></li>
+                    </ol>
+                </div>
+                  </div>
+                <p class="system-desc">Developing <strong>ShinAI-Agent</strong>, a robustness, fairness and dataset-shift monitoring framework for trustworthy clinical AI aligned with the EU AI Act (KINEMAI). Also collaborated on <strong>dashi</strong>, a Python library for analysing dataset shifts over time and across sources, and <strong>dashi HORIZON</strong>, an open repository of studies made with it.</p>
+                <div class="system-links">
+                    <a class="project-link" href="https://doi.org/10.3233/SHTI251537" target="_blank" rel="noopener">Paper: EFMI STC (2025) ↗</a>
+                    <a class="project-link" href="https://dashi.upv.es" target="_blank" rel="noopener">dashi ↗</a>
+                    <a class="project-link" href="https://dashihorizon.upv.es" target="_blank" rel="noopener">dashi HORIZON ↗</a>
+                  </div>
+              </article>
+
+              <article class="system" id="deepemc2">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>DeepEMC2 — 112 emergency calls</h4>
+                  <span class="project-tag">SES-CV · GVA · Omda CoordCom</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="Four connected parts: a 112 call is registered in CoordCom; the integration reads its data and sends it to the DeepEMC2 model; the predicted priority returns through the integration and updates the call in CoordCom.">
+<rect class="n" x="12" y="12" width="128" height="162" rx="10"/><rect class="hl" x="12" y="12" width="128" height="162" rx="10" data-in="0.05 0.3"/><text class="t" x="76" y="38" text-anchor="middle">112 call</text><path class="a" transform="translate(44 74) scale(2.300)" d="M6.600 10.800c1.400 2.800 3.800 5.100 6.600 6.600l2.200-2.200c.3-.3.7-.4 1-.2 1.100.4 2.300.6 3.600.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.600 21 3 13.400 3 4c0-.6.4-1 1-1h3.500c.6 0 1 .4 1 1 0 1.300.2 2.500.6 3.600.1.4 0 .7-.2 1z"/><path class="l ls" pathLength="1" data-draw="0.15 0.40" d="M78,80 A12,12 0 0 1 90,92"/><path class="l ls" pathLength="1" data-draw="0.37 0.62" d="M78,70 A22,22 0 0 1 100,92"/><path class="l ls" pathLength="1" data-draw="0.59 0.84" d="M78,60 A32,32 0 0 1 110,92"/><rect class="n" x="176" y="12" width="212" height="162" rx="10"/><rect class="hl" x="176" y="12" width="212" height="162" rx="10" data-in="1.25 1.5"/><text class="t" x="190" y="37" text-anchor="start">CoordCom</text><path class="e" pathLength="1" d="M140,93 H176" data-draw="1 1.2"/><circle class="k ks" r="5" data-flow="1.05 1.35" data-path="M140,93 H176"/>
+<g data-in="1.3 1.65"><rect class="nb" x="188" y="48" width="188" height="114" rx="8"/><text class="s" x="200" y="69" text-anchor="start">Call record</text><rect class="as" x="200" y="81" width="164" height="7" rx="3"/><rect class="as" x="200" y="97" width="164" height="7" rx="3"/><rect class="as" x="200" y="113" width="164" height="7" rx="3"/><text class="s" x="200" y="149" text-anchor="start">Priority</text><rect class="as" x="268" y="139" width="96" height="11" rx="4"/></g><rect class="a" x="200" y="81" width="150" height="7" rx="3" data-grow="1.5 1.7 x"/><rect class="a" x="200" y="97" width="96" height="7" rx="3" data-grow="1.62 1.82 x"/><rect class="a" x="200" y="113" width="126" height="7" rx="3" data-grow="1.74 1.94 x"/><path class="e" pathLength="1" d="M212,174 V195 H103 V216" data-draw="2 2.3"/><circle class="k" r="5" data-flow="2.15 2.7" data-path="M212,174 V195 H103 V216"/><text class="s" x="93" y="200" text-anchor="end" data-in="2 2.2">read</text><rect class="a" x="12" y="216" width="376" height="72" rx="10"/><text class="w" x="200" y="236" text-anchor="middle">Integration</text>
+<g data-in="2.65 2.9"><rect class="n" x="28" y="246" width="150" height="30" rx="7"/><text class="t" x="103" y="266" text-anchor="middle">Call data</text></g><path class="e" pathLength="1" d="M103,288 V330" data-draw="3 3.2"/><circle class="k" r="5" data-flow="3.05 3.5" data-path="M103,288 V330"/><text class="s" x="93" y="314" text-anchor="end" data-in="3 3.2">send</text><rect class="n" x="64" y="330" width="272" height="98" rx="10"/><rect class="hl" x="64" y="330" width="272" height="98" rx="10" data-in="3.4 3.65"/><text class="t" x="200" y="352" text-anchor="middle">DeepEMC2 model</text><path class="e et" d="M112,372 L170,366"/><path class="e et" d="M112,372 L170,382"/><path class="e et" d="M112,372 L170,398"/><path class="e et" d="M112,372 L170,414"/><path class="e et" d="M112,392 L170,366"/><path class="e et" d="M112,392 L170,382"/><path class="e et" d="M112,392 L170,398"/><path class="e et" d="M112,392 L170,414"/><path class="e et" d="M112,412 L170,366"/><path class="e et" d="M112,412 L170,382"/><path class="e et" d="M112,412 L170,398"/><path class="e et" d="M112,412 L170,414"/><path class="e et" d="M170,366 L230,372"/><path class="e et" d="M170,366 L230,392"/><path class="e et" d="M170,366 L230,412"/><path class="e et" d="M170,382 L230,372"/><path class="e et" d="M170,382 L230,392"/><path class="e et" d="M170,382 L230,412"/><path class="e et" d="M170,398 L230,372"/><path class="e et" d="M170,398 L230,392"/><path class="e et" d="M170,398 L230,412"/><path class="e et" d="M170,414 L230,372"/><path class="e et" d="M170,414 L230,392"/><path class="e et" d="M170,414 L230,412"/><path class="e et" d="M230,372 L288,392"/><path class="e et" d="M230,392 L288,392"/><path class="e et" d="M230,412 L288,392"/><path class="l ls" pathLength="1" data-draw="3.50 3.85" d="M112,372 L170,382 L230,392 L288,392"/><path class="l ls" pathLength="1" data-draw="3.60 3.95" d="M112,412 L170,398 L230,372 L288,392"/><circle class="a" cx="112" cy="372" r="4.5"/><circle class="a" cx="112" cy="392" r="4.5"/><circle class="a" cx="112" cy="412" r="4.5"/><circle class="a" cx="170" cy="366" r="4.5"/><circle class="a" cx="170" cy="382" r="4.5"/><circle class="a" cx="170" cy="398" r="4.5"/><circle class="a" cx="170" cy="414" r="4.5"/><circle class="a" cx="230" cy="372" r="4.5"/><circle class="a" cx="230" cy="392" r="4.5"/><circle class="a" cx="230" cy="412" r="4.5"/><circle class="a" cx="288" cy="392" r="4.5"/><path class="e" pathLength="1" d="M297,330 V288" data-draw="4 4.2"/><circle class="k ks" r="5" data-flow="4.05 4.5" data-path="M297,330 V288"/><text class="s" x="307" y="314" text-anchor="start" data-in="4 4.2">receive</text>
+<g data-in="4.45 4.7"><rect class="n" x="222" y="246" width="150" height="30" rx="7"/><text class="t" x="297" y="266" text-anchor="middle">Priority</text></g><path class="e" pathLength="1" d="M297,216 V174" data-draw="5 5.2"/><circle class="k ks" r="5" data-flow="5.05 5.5" data-path="M297,216 V174"/><text class="s" x="307" y="200" text-anchor="start" data-in="5 5.2">update</text><rect class="sg" x="268" y="139" width="80" height="11" rx="4" data-grow="5.4 5.75 x"/>
+<g data-in="5.7 5.95"><circle class="a" cx="372" cy="50" r="11"/><path class="ck" d="M367,50 l4,4 l7,-8"/></g>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Receive</strong><span>A medical emergency call to 112 comes in.</span></li>
+                      <li><strong>Register</strong><span>The call is registered in CoordCom, the emergency management software.</span></li>
+                      <li><strong>Read</strong><span>The integration reads the data for that call.</span></li>
+                      <li><strong>Send</strong><span>It sends the data to the DeepEMC2 model, which predicts the priority.</span></li>
+                      <li><strong>Return</strong><span>The integration receives the model's response.</span></li>
+                      <li><strong>Update</strong><span>The call is updated in CoordCom with the priority from the model.</span></li>
+                    </ol>
+                </div>
+                </div>
+                <p class="system-desc">Integrated <strong>DeepEMC2</strong>, a predictive AI model for prioritising medical emergency calls to 112, into Omda's CoordCom platform within the infrastructure of the Valencian Emergency Medical Service (SES-CV, GVA).</p>
+              </article>
+
+              <article class="system" id="lalaby">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>lalaby</h4>
+                  <span class="project-tag">AEI · GVA · mHealth</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="A phone records five sensor signals 24/7. An hourly and daily activity map and questionnaire answers feed a combined profile, which supports a chart of quality of life over time.">
+<clipPath id="lalaby-signals"><rect x="232" y="40" width="146" height="126"/></clipPath><rect class="n" x="12" y="12" width="104" height="158" rx="18"/><rect class="mu" x="48" y="20" width="32" height="4" rx="2"/><text class="t" x="64" y="46" text-anchor="middle">lalaby</text><circle class="rg" cx="64" cy="92" r="32"/><path class="l" pathLength="1" data-draw="0.05 0.7" d="M64,60 A32,32 0 1 1 63.900,60"/><text class="t" x="64" y="97" text-anchor="middle">24/7</text><text class="s" x="64" y="152" text-anchor="middle">Day and night</text><circle class="k ks" r="5" data-flow="0.1 0.75" data-path="M64,60 A32,32 0 1 1 63.900,60"/><rect class="n" x="128" y="12" width="260" height="158" rx="10"/><text class="t" x="140" y="34" text-anchor="start">Phone sensors</text><path class="e" pathLength="1" d="M116,91 H128" data-draw="0.1 0.25"/><circle class="k" r="5" data-flow="0.19 0.4" data-path="M116,91 H128"/>
+<g data-in="0.15 0.5"><text class="s" x="140" y="59" text-anchor="start">Movement</text>
+<g clip-path="url(#lalaby-signals)">
+<g data-stream="0 1 72"><path class="l l2" d="M232,50.6 L235,52.7 L238,51.8 L241,52.9 L244,53.4 L247,48.0 L250,54.3 L253,59.9 L256,59.4 L259,60.6 L262,54.8 L265,55.5 L268,59.4 L271,53.1 L274,50.8 L277,48.6 L280,49.2 L283,57.7 L286,55.7 L289,54.4 L292,58.0 L295,57.9 L298,62.5 L301,58.8 L304,50.6 L307,52.7 L310,51.8 L313,52.9 L316,53.4 L319,48.0 L322,54.3 L325,59.9 L328,59.4 L331,60.6 L334,54.8 L337,55.5 L340,59.4 L343,53.1 L346,50.8 L349,48.6 L352,49.2 L355,57.7 L358,55.7 L361,54.4 L364,58.0 L367,57.9 L370,62.5 L373,58.8 L376,50.6 L379,52.7 L382,51.8 L385,52.9 L388,53.4 L391,48.0 L394,54.3 L397,59.9 L400,59.4 L403,60.6 L406,54.8 L409,55.5 L412,59.4 L415,53.1 L418,50.8 L421,48.6 L424,49.2 L427,57.7 L430,55.7 L433,54.4 L436,58.0 L439,57.9 L442,62.5 L445,58.8 L448,50.6 L451,52.7"/></g></g></g>
+<g data-in="0.27 0.62"><text class="s" x="140" y="84" text-anchor="start">Location</text>
+<g clip-path="url(#lalaby-signals)">
+<g data-stream="0 1 72"><path class="l l2 ls" d="M232,87 H246 V74 H262 V87 H280 V79 H288 V87 H304 H318 V74 H334 V87 H352 V79 H360 V87 H376 H390 V74 H406 V87 H424 V79 H432 V87 H448 H462 V74 H478 V87 H496 V79 H504 V87 H520"/></g></g></g>
+<g data-in="0.39 0.74"><text class="s" x="140" y="109" text-anchor="start">Talk activity</text>
+<g clip-path="url(#lalaby-signals)">
+<g data-stream="0 1 72"><path class="l l2" d="M232,102.4 L235,100.3 L238,106.8 L241,109.8 L244,101.9 L247,101.7 L250,108.9 L253,105.1 L256,104.5 L259,103.2 L262,107.0 L265,103.5 L268,107.6 L271,103.2 L274,103.2 L277,106.7 L280,108.1 L283,101.8 L286,101.1 L289,111.4 L292,105.5 L295,100.3 L298,103.0 L301,113.0 L304,102.4 L307,100.3 L310,106.8 L313,109.8 L316,101.9 L319,101.7 L322,108.9 L325,105.1 L328,104.5 L331,103.2 L334,107.0 L337,103.5 L340,107.6 L343,103.2 L346,103.2 L349,106.7 L352,108.1 L355,101.8 L358,101.1 L361,111.4 L364,105.5 L367,100.3 L370,103.0 L373,113.0 L376,102.4 L379,100.3 L382,106.8 L385,109.8 L388,101.9 L391,101.7 L394,108.9 L397,105.1 L400,104.5 L403,103.2 L406,107.0 L409,103.5 L412,107.6 L415,103.2 L418,103.2 L421,106.7 L424,108.1 L427,101.8 L430,101.1 L433,111.4 L436,105.5 L439,100.3 L442,103.0 L445,113.0 L448,102.4 L451,100.3"/></g></g></g>
+<g data-in="0.51 0.86"><text class="s" x="140" y="134" text-anchor="start">Calls</text>
+<g clip-path="url(#lalaby-signals)">
+<g data-stream="0 1 72">
+<g transform="translate(-34 0)"><path class="l l2 ls" d="M232,137 H246 V124 H262 V137 H280 V129 H288 V137 H304 H318 V124 H334 V137 H352 V129 H360 V137 H376 H390 V124 H406 V137 H424 V129 H432 V137 H448 H462 V124 H478 V137 H496 V129 H504 V137 H520"/></g></g></g></g>
+<g data-in="0.63 0.98"><text class="s" x="140" y="159" text-anchor="start">Data usage</text>
+<g clip-path="url(#lalaby-signals)">
+<g data-stream="0 1 72"><path class="l l2" d="M232,151.3 L235,152.9 L238,155.3 L241,153.1 L244,153.5 L247,153.1 L250,148.3 L253,148.3 L256,150.2 L259,149.7 L262,153.8 L265,157.7 L268,156.1 L271,157.0 L274,157.4 L277,154.3 L280,156.3 L283,159.6 L286,159.2 L289,161.6 L292,162.5 L295,157.7 L298,156.0 L301,155.0 L304,151.3 L307,152.9 L310,155.3 L313,153.1 L316,153.5 L319,153.1 L322,148.3 L325,148.3 L328,150.2 L331,149.7 L334,153.8 L337,157.7 L340,156.1 L343,157.0 L346,157.4 L349,154.3 L352,156.3 L355,159.6 L358,159.2 L361,161.6 L364,162.5 L367,157.7 L370,156.0 L373,155.0 L376,151.3 L379,152.9 L382,155.3 L385,153.1 L388,153.5 L391,153.1 L394,148.3 L397,148.3 L400,150.2 L403,149.7 L406,153.8 L409,157.7 L412,156.1 L415,157.0 L418,157.4 L421,154.3 L424,156.3 L427,159.6 L430,159.2 L433,161.6 L436,162.5 L439,157.7 L442,156.0 L445,155.0 L448,151.3 L451,152.9"/></g></g></g><path class="e" pathLength="1" d="M281,170 V182" data-draw="1 1.12"/><circle class="k" r="5" data-flow="1.07 1.25" data-path="M281,170 V182"/>
+<g data-in="1.05 1.25"><rect class="n" x="174" y="182" width="214" height="116" rx="10"/><text class="t" x="185" y="203" text-anchor="start">24 hours × 7 days</text></g>
+<g data-in="1.2 1.32"><rect class="a" x="185" y="212" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="185" y="223" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="185" y="234" width="7" height="10" rx="1.500" fill-opacity="0.09"/><rect class="a" x="185" y="245" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="185" y="256" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="185" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="185" y="278" width="7" height="10" rx="1.500" fill-opacity="0.06"/></g>
+<g data-in="1.23 1.35"><rect class="a" x="193" y="212" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="193" y="223" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="193" y="234" width="7" height="10" rx="1.500" fill-opacity="0.09"/><rect class="a" x="193" y="245" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="193" y="256" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="193" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="193" y="278" width="7" height="10" rx="1.500" fill-opacity="0.07"/></g>
+<g data-in="1.26 1.38"><rect class="a" x="201" y="212" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="201" y="223" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="201" y="234" width="7" height="10" rx="1.500" fill-opacity="0.10"/><rect class="a" x="201" y="245" width="7" height="10" rx="1.500" fill-opacity="0.09"/><rect class="a" x="201" y="256" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="201" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="201" y="278" width="7" height="10" rx="1.500" fill-opacity="0.06"/></g>
+<g data-in="1.28 1.4"><rect class="a" x="209" y="212" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="209" y="223" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="209" y="234" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="209" y="245" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="209" y="256" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="209" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="209" y="278" width="7" height="10" rx="1.500" fill-opacity="0.06"/></g>
+<g data-in="1.31 1.43"><rect class="a" x="217" y="212" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="217" y="223" width="7" height="10" rx="1.500" fill-opacity="0.09"/><rect class="a" x="217" y="234" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="217" y="245" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="217" y="256" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="217" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="217" y="278" width="7" height="10" rx="1.500" fill-opacity="0.06"/></g>
+<g data-in="1.34 1.46"><rect class="a" x="225" y="212" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="225" y="223" width="7" height="10" rx="1.500" fill-opacity="0.10"/><rect class="a" x="225" y="234" width="7" height="10" rx="1.500" fill-opacity="0.10"/><rect class="a" x="225" y="245" width="7" height="10" rx="1.500" fill-opacity="0.09"/><rect class="a" x="225" y="256" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="225" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="225" y="278" width="7" height="10" rx="1.500" fill-opacity="0.06"/></g>
+<g data-in="1.37 1.49"><rect class="a" x="233" y="212" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="233" y="223" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="233" y="234" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="233" y="245" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="233" y="256" width="7" height="10" rx="1.500" fill-opacity="0.09"/><rect class="a" x="233" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="233" y="278" width="7" height="10" rx="1.500" fill-opacity="0.07"/></g>
+<g data-in="1.4 1.52"><rect class="a" x="241" y="212" width="7" height="10" rx="1.500" fill-opacity="0.43"/><rect class="a" x="241" y="223" width="7" height="10" rx="1.500" fill-opacity="0.24"/><rect class="a" x="241" y="234" width="7" height="10" rx="1.500" fill-opacity="0.28"/><rect class="a" x="241" y="245" width="7" height="10" rx="1.500" fill-opacity="0.45"/><rect class="a" x="241" y="256" width="7" height="10" rx="1.500" fill-opacity="0.35"/><rect class="a" x="241" y="267" width="7" height="10" rx="1.500" fill-opacity="0.35"/><rect class="a" x="241" y="278" width="7" height="10" rx="1.500" fill-opacity="0.25"/></g>
+<g data-in="1.42 1.54"><rect class="a" x="249" y="212" width="7" height="10" rx="1.500" fill-opacity="0.30"/><rect class="a" x="249" y="223" width="7" height="10" rx="1.500" fill-opacity="0.46"/><rect class="a" x="249" y="234" width="7" height="10" rx="1.500" fill-opacity="0.50"/><rect class="a" x="249" y="245" width="7" height="10" rx="1.500" fill-opacity="0.36"/><rect class="a" x="249" y="256" width="7" height="10" rx="1.500" fill-opacity="0.31"/><rect class="a" x="249" y="267" width="7" height="10" rx="1.500" fill-opacity="0.28"/><rect class="a" x="249" y="278" width="7" height="10" rx="1.500" fill-opacity="0.41"/></g>
+<g data-in="1.45 1.57"><rect class="a" x="257" y="212" width="7" height="10" rx="1.500" fill-opacity="0.63"/><rect class="a" x="257" y="223" width="7" height="10" rx="1.500" fill-opacity="0.40"/><rect class="a" x="257" y="234" width="7" height="10" rx="1.500" fill-opacity="0.45"/><rect class="a" x="257" y="245" width="7" height="10" rx="1.500" fill-opacity="0.40"/><rect class="a" x="257" y="256" width="7" height="10" rx="1.500" fill-opacity="0.38"/><rect class="a" x="257" y="267" width="7" height="10" rx="1.500" fill-opacity="0.48"/><rect class="a" x="257" y="278" width="7" height="10" rx="1.500" fill-opacity="0.32"/></g>
+<g data-in="1.48 1.6"><rect class="a" x="265" y="212" width="7" height="10" rx="1.500" fill-opacity="0.69"/><rect class="a" x="265" y="223" width="7" height="10" rx="1.500" fill-opacity="0.64"/><rect class="a" x="265" y="234" width="7" height="10" rx="1.500" fill-opacity="0.53"/><rect class="a" x="265" y="245" width="7" height="10" rx="1.500" fill-opacity="0.77"/><rect class="a" x="265" y="256" width="7" height="10" rx="1.500" fill-opacity="0.50"/><rect class="a" x="265" y="267" width="7" height="10" rx="1.500" fill-opacity="0.55"/><rect class="a" x="265" y="278" width="7" height="10" rx="1.500" fill-opacity="0.37"/></g>
+<g data-in="1.51 1.63"><rect class="a" x="273" y="212" width="7" height="10" rx="1.500" fill-opacity="0.68"/><rect class="a" x="273" y="223" width="7" height="10" rx="1.500" fill-opacity="0.58"/><rect class="a" x="273" y="234" width="7" height="10" rx="1.500" fill-opacity="0.61"/><rect class="a" x="273" y="245" width="7" height="10" rx="1.500" fill-opacity="0.95"/><rect class="a" x="273" y="256" width="7" height="10" rx="1.500" fill-opacity="0.87"/><rect class="a" x="273" y="267" width="7" height="10" rx="1.500" fill-opacity="0.47"/><rect class="a" x="273" y="278" width="7" height="10" rx="1.500" fill-opacity="0.68"/></g>
+<g data-in="1.54 1.66"><rect class="a" x="281" y="212" width="7" height="10" rx="1.500" fill-opacity="0.54"/><rect class="a" x="281" y="223" width="7" height="10" rx="1.500" fill-opacity="0.62"/><rect class="a" x="281" y="234" width="7" height="10" rx="1.500" fill-opacity="0.82"/><rect class="a" x="281" y="245" width="7" height="10" rx="1.500" fill-opacity="0.73"/><rect class="a" x="281" y="256" width="7" height="10" rx="1.500" fill-opacity="0.49"/><rect class="a" x="281" y="267" width="7" height="10" rx="1.500" fill-opacity="0.66"/><rect class="a" x="281" y="278" width="7" height="10" rx="1.500" fill-opacity="0.40"/></g>
+<g data-in="1.56 1.68"><rect class="a" x="289" y="212" width="7" height="10" rx="1.500" fill-opacity="0.45"/><rect class="a" x="289" y="223" width="7" height="10" rx="1.500" fill-opacity="0.64"/><rect class="a" x="289" y="234" width="7" height="10" rx="1.500" fill-opacity="0.48"/><rect class="a" x="289" y="245" width="7" height="10" rx="1.500" fill-opacity="0.47"/><rect class="a" x="289" y="256" width="7" height="10" rx="1.500" fill-opacity="0.39"/><rect class="a" x="289" y="267" width="7" height="10" rx="1.500" fill-opacity="0.29"/><rect class="a" x="289" y="278" width="7" height="10" rx="1.500" fill-opacity="0.43"/></g>
+<g data-in="1.59 1.71"><rect class="a" x="297" y="212" width="7" height="10" rx="1.500" fill-opacity="0.36"/><rect class="a" x="297" y="223" width="7" height="10" rx="1.500" fill-opacity="0.46"/><rect class="a" x="297" y="234" width="7" height="10" rx="1.500" fill-opacity="0.40"/><rect class="a" x="297" y="245" width="7" height="10" rx="1.500" fill-opacity="0.42"/><rect class="a" x="297" y="256" width="7" height="10" rx="1.500" fill-opacity="0.57"/><rect class="a" x="297" y="267" width="7" height="10" rx="1.500" fill-opacity="0.32"/><rect class="a" x="297" y="278" width="7" height="10" rx="1.500" fill-opacity="0.34"/></g>
+<g data-in="1.62 1.74"><rect class="a" x="305" y="212" width="7" height="10" rx="1.500" fill-opacity="0.51"/><rect class="a" x="305" y="223" width="7" height="10" rx="1.500" fill-opacity="0.32"/><rect class="a" x="305" y="234" width="7" height="10" rx="1.500" fill-opacity="0.31"/><rect class="a" x="305" y="245" width="7" height="10" rx="1.500" fill-opacity="0.52"/><rect class="a" x="305" y="256" width="7" height="10" rx="1.500" fill-opacity="0.50"/><rect class="a" x="305" y="267" width="7" height="10" rx="1.500" fill-opacity="0.26"/><rect class="a" x="305" y="278" width="7" height="10" rx="1.500" fill-opacity="0.24"/></g>
+<g data-in="1.65 1.77"><rect class="a" x="313" y="212" width="7" height="10" rx="1.500" fill-opacity="0.56"/><rect class="a" x="313" y="223" width="7" height="10" rx="1.500" fill-opacity="0.62"/><rect class="a" x="313" y="234" width="7" height="10" rx="1.500" fill-opacity="0.38"/><rect class="a" x="313" y="245" width="7" height="10" rx="1.500" fill-opacity="0.63"/><rect class="a" x="313" y="256" width="7" height="10" rx="1.500" fill-opacity="0.61"/><rect class="a" x="313" y="267" width="7" height="10" rx="1.500" fill-opacity="0.39"/><rect class="a" x="313" y="278" width="7" height="10" rx="1.500" fill-opacity="0.34"/></g>
+<g data-in="1.68 1.8"><rect class="a" x="321" y="212" width="7" height="10" rx="1.500" fill-opacity="0.45"/><rect class="a" x="321" y="223" width="7" height="10" rx="1.500" fill-opacity="0.42"/><rect class="a" x="321" y="234" width="7" height="10" rx="1.500" fill-opacity="0.80"/><rect class="a" x="321" y="245" width="7" height="10" rx="1.500" fill-opacity="0.50"/><rect class="a" x="321" y="256" width="7" height="10" rx="1.500" fill-opacity="0.69"/><rect class="a" x="321" y="267" width="7" height="10" rx="1.500" fill-opacity="0.38"/><rect class="a" x="321" y="278" width="7" height="10" rx="1.500" fill-opacity="0.56"/></g>
+<g data-in="1.7 1.82"><rect class="a" x="329" y="212" width="7" height="10" rx="1.500" fill-opacity="0.72"/><rect class="a" x="329" y="223" width="7" height="10" rx="1.500" fill-opacity="0.58"/><rect class="a" x="329" y="234" width="7" height="10" rx="1.500" fill-opacity="0.53"/><rect class="a" x="329" y="245" width="7" height="10" rx="1.500" fill-opacity="0.77"/><rect class="a" x="329" y="256" width="7" height="10" rx="1.500" fill-opacity="0.48"/><rect class="a" x="329" y="267" width="7" height="10" rx="1.500" fill-opacity="0.41"/><rect class="a" x="329" y="278" width="7" height="10" rx="1.500" fill-opacity="0.53"/></g>
+<g data-in="1.73 1.85"><rect class="a" x="337" y="212" width="7" height="10" rx="1.500" fill-opacity="0.75"/><rect class="a" x="337" y="223" width="7" height="10" rx="1.500" fill-opacity="0.65"/><rect class="a" x="337" y="234" width="7" height="10" rx="1.500" fill-opacity="0.52"/><rect class="a" x="337" y="245" width="7" height="10" rx="1.500" fill-opacity="0.78"/><rect class="a" x="337" y="256" width="7" height="10" rx="1.500" fill-opacity="0.49"/><rect class="a" x="337" y="267" width="7" height="10" rx="1.500" fill-opacity="0.31"/><rect class="a" x="337" y="278" width="7" height="10" rx="1.500" fill-opacity="0.39"/></g>
+<g data-in="1.76 1.88"><rect class="a" x="345" y="212" width="7" height="10" rx="1.500" fill-opacity="0.46"/><rect class="a" x="345" y="223" width="7" height="10" rx="1.500" fill-opacity="0.33"/><rect class="a" x="345" y="234" width="7" height="10" rx="1.500" fill-opacity="0.37"/><rect class="a" x="345" y="245" width="7" height="10" rx="1.500" fill-opacity="0.43"/><rect class="a" x="345" y="256" width="7" height="10" rx="1.500" fill-opacity="0.50"/><rect class="a" x="345" y="267" width="7" height="10" rx="1.500" fill-opacity="0.27"/><rect class="a" x="345" y="278" width="7" height="10" rx="1.500" fill-opacity="0.32"/></g>
+<g data-in="1.79 1.91"><rect class="a" x="353" y="212" width="7" height="10" rx="1.500" fill-opacity="0.47"/><rect class="a" x="353" y="223" width="7" height="10" rx="1.500" fill-opacity="0.49"/><rect class="a" x="353" y="234" width="7" height="10" rx="1.500" fill-opacity="0.41"/><rect class="a" x="353" y="245" width="7" height="10" rx="1.500" fill-opacity="0.42"/><rect class="a" x="353" y="256" width="7" height="10" rx="1.500" fill-opacity="0.39"/><rect class="a" x="353" y="267" width="7" height="10" rx="1.500" fill-opacity="0.21"/><rect class="a" x="353" y="278" width="7" height="10" rx="1.500" fill-opacity="0.19"/></g>
+<g data-in="1.82 1.94"><rect class="a" x="361" y="212" width="7" height="10" rx="1.500" fill-opacity="0.22"/><rect class="a" x="361" y="223" width="7" height="10" rx="1.500" fill-opacity="0.42"/><rect class="a" x="361" y="234" width="7" height="10" rx="1.500" fill-opacity="0.37"/><rect class="a" x="361" y="245" width="7" height="10" rx="1.500" fill-opacity="0.43"/><rect class="a" x="361" y="256" width="7" height="10" rx="1.500" fill-opacity="0.22"/><rect class="a" x="361" y="267" width="7" height="10" rx="1.500" fill-opacity="0.27"/><rect class="a" x="361" y="278" width="7" height="10" rx="1.500" fill-opacity="0.24"/></g>
+<g data-in="1.84 1.96"><rect class="a" x="369" y="212" width="7" height="10" rx="1.500" fill-opacity="0.08"/><rect class="a" x="369" y="223" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="369" y="234" width="7" height="10" rx="1.500" fill-opacity="0.10"/><rect class="a" x="369" y="245" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="369" y="256" width="7" height="10" rx="1.500" fill-opacity="0.07"/><rect class="a" x="369" y="267" width="7" height="10" rx="1.500" fill-opacity="0.06"/><rect class="a" x="369" y="278" width="7" height="10" rx="1.500" fill-opacity="0.07"/></g><path class="e" pathLength="1" d="M64,170 V182" data-draw="2 2.12"/><circle class="k" r="5" data-flow="2.08 2.25" data-path="M64,170 V182"/>
+<g data-in="2.05 2.25"><rect class="n" x="12" y="182" width="150" height="116" rx="10"/><text class="t" x="24" y="203" text-anchor="start">Questionnaires</text></g>
+<g data-in="2.2 2.35"><rect class="as" x="22" y="212" width="130" height="24" rx="5"/><rect class="mu" x="30" y="217" width="84" height="3.5" rx="1.5"/><circle class="dot" cx="35" cy="228" r="4"/><circle class="dot" cx="62" cy="228" r="4"/><circle class="dot" cx="89" cy="228" r="4"/><circle class="dot" cx="116" cy="228" r="4"/><circle class="dot" cx="143" cy="228" r="4"/></g><circle class="sg" cx="116" cy="228" r="4" data-in="2.45 2.6"/>
+<g data-in="2.35 2.5"><rect class="as" x="22" y="239" width="130" height="24" rx="5"/><rect class="mu" x="30" y="244" width="62" height="3.5" rx="1.5"/><circle class="dot" cx="35" cy="255" r="4"/><circle class="dot" cx="62" cy="255" r="4"/><circle class="dot" cx="89" cy="255" r="4"/><circle class="dot" cx="116" cy="255" r="4"/><circle class="dot" cx="143" cy="255" r="4"/></g><circle class="sg" cx="62" cy="255" r="4" data-in="2.6 2.75"/>
+<g data-in="2.5 2.65"><rect class="as" x="22" y="266" width="130" height="24" rx="5"/><rect class="mu" x="30" y="271" width="96" height="3.5" rx="1.5"/><circle class="dot" cx="35" cy="282" r="4"/><circle class="dot" cx="62" cy="282" r="4"/><circle class="dot" cx="89" cy="282" r="4"/><circle class="dot" cx="116" cy="282" r="4"/><circle class="dot" cx="143" cy="282" r="4"/></g><circle class="sg" cx="143" cy="282" r="4" data-in="2.75 2.9"/><path class="e" pathLength="1" d="M324,298 V310" data-draw="3 3.12"/><circle class="k" r="5" data-flow="3.08 3.25" data-path="M324,298 V310"/><path class="e" pathLength="1" d="M162,270 H168 V304 H290 V310" data-draw="3 3.23"/><circle class="k" r="5" data-flow="3.14 3.45" data-path="M162,270 H168 V304 H290 V310"/>
+<g data-in="3.15 3.35"><rect class="n" x="260" y="310" width="128" height="118" rx="10"/><text class="t" x="324" y="331" text-anchor="middle">Profile</text></g>
+<g data-in="3.3 3.5"><polygon class="e et" points="324.0,369.0 335.3,375.5 335.3,388.5 324.0,395.0 312.7,388.5 312.7,375.5"/><polygon class="e et" points="324.0,356.0 346.5,369.0 346.5,395.0 324.0,408.0 301.5,395.0 301.5,369.0"/><polygon class="e et" points="324.0,343.0 357.8,362.5 357.8,401.5 324.0,421.0 290.2,401.5 290.2,362.5"/><path class="e et" d="M324,382 L324.0,343.0"/><path class="e et" d="M324,382 L357.8,362.5"/><path class="e et" d="M324,382 L357.8,401.5"/><path class="e et" d="M324,382 L324.0,421.0"/><path class="e et" d="M324,382 L290.2,401.5"/><path class="e et" d="M324,382 L290.2,362.5"/></g><polygon class="ra" points="324.0,346.9 349.3,367.4 352.7,398.6 324.0,409.3 297.0,397.6 293.6,364.4" data-in="3.45 3.7"/><polygon class="rb" points="324.0,356.6 352.7,365.4 342.6,392.7 324.0,413.2 303.7,393.7 300.4,368.4" data-in="3.65 3.9"/><path class="e" pathLength="1" d="M260,369 H248" data-draw="4 4.12"/><circle class="k" r="5" data-flow="4.08 4.25" data-path="M260,369 H248"/>
+<g data-in="4.05 4.25"><rect class="n" x="12" y="310" width="236" height="118" rx="10"/><text class="t" x="24" y="331" text-anchor="start">Quality of life over time</text><path class="e et" d="M24,418 H236 M24,366 H236 M24,392 H236"/></g>
+<g data-in="4.5 4.85"><path class="as" fill-opacity=".8" d="M24,418 L24,383.9 L28,386.3 L32,388.0 L36,388.8 L40,388.7 L44,388.0 L48,386.7 L52,385.3 L56,383.9 L60,382.7 L64,382.0 L68,381.7 L72,381.9 L76,382.4 L80,383.1 L84,383.7 L88,384.0 L92,383.8 L96,382.8 L100,381.1 L104,378.6 L108,375.4 L112,371.8 L116,368.0 L120,364.3 L124,361.2 L128,358.7 L132,357.3 L136,356.8 L140,357.5 L144,359.1 L148,361.6 L152,364.5 L156,367.6 L160,370.6 L164,373.2 L168,375.2 L172,376.5 L176,377.1 L180,377.1 L184,376.6 L188,375.9 L192,375.2 L196,374.7 L200,374.6 L204,375.0 L208,375.9 L212,377.1 L216,378.7 L220,380.2 L224,381.4 L228,382.2 L232,382.2 L236,381.2 V418 Z"/></g><path class="l" pathLength="1" data-draw="4.2 4.75" d="M24,383.9 L28,386.3 L32,388.0 L36,388.8 L40,388.7 L44,388.0 L48,386.7 L52,385.3 L56,383.9 L60,382.7 L64,382.0 L68,381.7 L72,381.9 L76,382.4 L80,383.1 L84,383.7 L88,384.0 L92,383.8 L96,382.8 L100,381.1 L104,378.6 L108,375.4 L112,371.8 L116,368.0 L120,364.3 L124,361.2 L128,358.7 L132,357.3 L136,356.8 L140,357.5 L144,359.1 L148,361.6 L152,364.5 L156,367.6 L160,370.6 L164,373.2 L168,375.2 L172,376.5 L176,377.1 L180,377.1 L184,376.6 L188,375.9 L192,375.2 L196,374.7 L200,374.6 L204,375.0 L208,375.9 L212,377.1 L216,378.7 L220,380.2 L224,381.4 L228,382.2 L232,382.2 L236,381.2"/><circle class="sgp" cx="44" cy="388.0" r="5" data-in="4.3 4.42"/><circle class="sgp" cx="84" cy="383.7" r="5" data-in="4.39 4.51"/><circle class="sgp" cx="124" cy="361.2" r="5" data-in="4.48 4.6"/><circle class="sgp" cx="164" cy="373.2" r="5" data-in="4.57 4.69"/><circle class="sgp" cx="204" cy="375.0" r="5" data-in="4.66 4.78"/><circle class="sgp" cx="232" cy="382.2" r="5" data-in="4.75 4.87"/>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Sense</strong><span>The phone records signals continuously, 24 hours a day, 7 days a week.</span></li>
+                      <li><strong>Track</strong><span>Sensor data helps show activity patterns by hour and by day.</span></li>
+                      <li><strong>Ask</strong><span>Questionnaires in the app add how each person feels.</span></li>
+                      <li><strong>Combine</strong><span>Sensor data and questionnaire answers are brought together.</span></li>
+                      <li><strong>Monitor</strong><span>Together, they help follow quality of life over time.</span></li>
+                    </ol>
+                </div>
+                  </div>
+                <p class="system-desc">Developed the Android app of <strong>lalaby</strong>, including the whole smartphone-sensing layer to monitor quality of life alongside integrated questionnaires, deployed in Lalaby Lung (100 patients with advanced lung cancer), Lalaby Glioblastoma (20 patients) and Lalaby ruralLife (500 older adults in rural areas).</p>
+                <div class="system-links">
+                    <a class="project-link" href="https://lalabyserver.upv.es/" target="_blank" rel="noopener">lalaby website ↗</a>
+                    <a class="project-link" href="https://doi.org/10.3390/ijerph16030461" target="_blank" rel="noopener">Paper: IJERPH (2019) ↗</a>
+                    <a class="project-link" href="https://doi.org/10.1080/10447318.2022.2121561" target="_blank" rel="noopener">Paper: Int. J. Human–Computer Interaction (2024) ↗</a>
+                    <a class="project-link" href="https://doi.org/10.2196/89765" target="_blank" rel="noopener">Paper: JMIR Formative Research (2026) ↗</a>
+                  </div>
+              </article>
+
+              <article class="system" id="diti">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>diti — HORUS</h4>
+                  <span class="project-tag">Horizon Europe · Urban health</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="One React Native and Expo app runs on iOS and Android. Native modules collect passive sensing data, the app collects questionnaires, and both support the HORUS study.">
+<rect class="n" x="58" y="12" width="112" height="72" rx="16"/><rect class="mu" x="98" y="20" width="32" height="4" rx="2"/><text class="t" x="114" y="56" text-anchor="middle">iOS</text><path class="e" pathLength="1" d="M114,84 V112" data-draw="0.2 0.45"/><circle class="k" r="5" data-flow="0.35 0.7" data-path="M114,84 V112"/><rect class="n" x="230" y="12" width="112" height="72" rx="16"/><rect class="mu" x="270" y="20" width="32" height="4" rx="2"/><text class="t" x="286" y="56" text-anchor="middle">Android</text><path class="e" pathLength="1" d="M286,84 V112" data-draw="0.2 0.45"/><circle class="k" r="5" data-flow="0.35 0.7" data-path="M286,84 V112"/>
+<g data-in="0.4 0.75"><rect class="a" x="16" y="112" width="368" height="52" rx="10"/><text class="w" x="200" y="143" text-anchor="middle">One React Native / Expo app</text></g><path class="e" pathLength="1" d="M72,164 V194" data-draw="1 1.2"/><circle class="k" r="5" data-flow="1.12 1.4" data-path="M72,164 V194"/>
+<g data-in="1.15 1.5"><rect class="n" x="16" y="194" width="112" height="58" rx="10"/><text class="t" x="72.0" y="220.0" text-anchor="middle">iOS</text><text class="s" x="72.0" y="238.0" text-anchor="middle">native module</text></g><path class="e" pathLength="1" d="M72,252 V284" data-draw="1.45 1.65"/><circle class="k" r="5" data-flow="1.57 1.85" data-path="M72,252 V284"/><path class="e" pathLength="1" d="M200,164 V194" data-draw="1.2 1.4"/><circle class="k" r="5" data-flow="1.32 1.6" data-path="M200,164 V194"/>
+<g data-in="1.3499999999999999 1.7"><rect class="n" x="144" y="194" width="112" height="58" rx="10"/><text class="t" x="200.0" y="220.0" text-anchor="middle">Android</text><text class="s" x="200.0" y="238.0" text-anchor="middle">native module</text></g><path class="e" pathLength="1" d="M200,252 V284" data-draw="1.65 1.85"/><circle class="k" r="5" data-flow="1.77 2.05" data-path="M200,252 V284"/>
+<g data-in="1.65 1.9"><rect class="n" x="16" y="284" width="240" height="52" rx="10"/><text class="t" x="30" y="315" text-anchor="start">Passive sensing</text></g><path class="l" pathLength="1" data-draw="1.7 2" d="M156.0,318.9 L159.6,312.9 L163.2,302.0 L166.8,298.0 L170.3,304.1 L173.9,311.2 L177.5,310.7 L181.1,306.5 L184.7,308.2 L188.2,317.0 L191.8,322.8 L195.4,317.8 L199.0,307.5 L202.6,303.2 L206.2,307.2 L209.8,310.3 L213.3,306.1 L216.9,300.1 L220.5,302.6 L224.1,313.2 L227.7,320.9 L231.2,318.2 L234.8,311.0 L238.4,309.5 L242.0,314.0"/><path class="e" pathLength="1" d="M328,164 V194" data-draw="2 2.2"/><circle class="k" r="5" data-flow="2.12 2.4" data-path="M328,164 V194"/>
+<g data-in="2.15 2.5"><rect class="n" x="272" y="194" width="112" height="142" rx="10"/><text class="t" x="328" y="220" text-anchor="middle">Questions</text></g>
+<g data-in="2.25 2.6"><rect class="as" x="286" y="238" width="16" height="16" rx="4"/><rect class="mu" x="310" y="244" width="58" height="4" rx="2"/></g><path class="i" pathLength="1" data-draw="2.50 2.65" d="M290,246 l3,4 l6,-8"/>
+<g data-in="2.37 2.72"><rect class="as" x="286" y="269" width="16" height="16" rx="4"/><rect class="mu" x="310" y="275" width="58" height="4" rx="2"/></g><path class="i" pathLength="1" data-draw="2.64 2.79" d="M290,277 l3,4 l6,-8"/>
+<g data-in="2.49 2.84"><rect class="as" x="286" y="300" width="16" height="16" rx="4"/><rect class="mu" x="310" y="306" width="58" height="4" rx="2"/></g><path class="i" pathLength="1" data-draw="2.78 2.93" d="M290,308 l3,4 l6,-8"/><path class="e" pathLength="1" d="M136,336 V366" data-draw="3 3.23"/><circle class="k" r="5" data-flow="3.14 3.45" data-path="M136,336 V366"/><path class="e" pathLength="1" d="M328,336 V366" data-draw="3.1 3.33"/><circle class="k" r="5" data-flow="3.23 3.55" data-path="M328,336 V366"/>
+<g data-in="3.3 3.65"><rect class="n" x="16" y="366" width="368" height="60" rx="10"/><text class="t" x="200.0" y="393.0" text-anchor="middle">HORUS study</text><text class="s" x="200.0" y="411.0" text-anchor="middle">participants monitored over time</text></g>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Share</strong><span>One React Native / Expo app runs on both iOS and Android.</span></li>
+                      <li><strong>Sense</strong><span>Custom native modules collect sensor data on each platform.</span></li>
+                      <li><strong>Ask</strong><span>Participants answer questionnaires in the same app.</span></li>
+                      <li><strong>Monitor</strong><span>Both types of data help the HORUS study follow its participants.</span></li>
+                    </ol>
+                </div>
+                </div>
+                <p class="system-desc">Co-developed <strong>diti</strong>, a cross-platform (iOS &amp; Android) React Native / Expo app with custom native modules for passive sensing and questionnaires, for the HORUS project on urban built environments and non-communicable diseases (Horizon Europe).</p>
+              </article>
+
+              <article class="system" id="agri-food">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>Agri-food — smart irrigation</h4>
+                  <span class="project-tag">Master's thesis</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="Field sensor and weather station data is prepared to train a neural network that predicts soil moisture. An evolutionary optimiser uses that model and the rain forecast to test irrigation plans and choose the best one.">
+<g><rect class="n" x="12" y="12" width="182" height="60" rx="10"/><text class="t" x="103.0" y="39.0" text-anchor="middle">Field sensors</text><text class="s" x="103.0" y="57.0" text-anchor="middle">moisture, temp., flow</text></g>
+<g data-in="0.2 0.55"><rect class="n" x="206" y="12" width="182" height="60" rx="10"/><text class="t" x="297.0" y="39.0" text-anchor="middle">Weather stations</text><text class="s" x="297.0" y="57.0" text-anchor="middle">rain, radiation, ET</text></g><path class="e" pathLength="1" d="M103,72 V100" data-draw="0.6 0.85"/><circle class="k" r="5" data-flow="0.75 1.1" data-path="M103,72 V100"/><path class="e" pathLength="1" d="M297,72 V100" data-draw="0.7 0.95"/><circle class="k" r="5" data-flow="0.85 1.2" data-path="M297,72 V100"/>
+<g data-in="1 1.35"><rect class="n" x="12" y="100" width="376" height="66" rx="10"/><text class="s" x="26" y="121" text-anchor="start">Raw data</text><text class="s" x="374" y="121" text-anchor="end">Prepared data</text></g><path class="e" pathLength="1" data-draw="1.10 1.40" d="M26.0,140.8 L33.0,135.4 L40.0,135.8 L47.0,131.2 L54.0,129.9 L61.0,135.5 L68.0,144.6"/><path class="e" pathLength="1" data-draw="1.22 1.52" d="M84.0,151.8 L89.0,153.6 L94.0,148.7 L99.0,153.3 L104.0,150.2 L109.0,148.1 L114.0,145.6"/><path class="e" pathLength="1" data-draw="1.31 1.61" d="M130.0,138.6 L136.0,144.1 L142.0,140.5 L148.0,138.9 L154.0,138.7 L160.0,132.5 L166.0,136.1"/><path class="e" pathLength="1" d="M178,145 H222" data-draw="1.45 1.65"/><circle class="k" r="5" data-flow="1.57 1.85" data-path="M178,145 H222"/><path class="l" pathLength="1" data-draw="1.65 1.98" d="M234.0,144.0 L239.0,141.2 L244.0,138.7 L249.0,136.7 L254.0,135.5 L259.0,135.0 L264.0,135.4 L269.0,136.7 L274.0,138.6 L279.0,141.1 L284.0,143.9 L289.0,146.6 L294.0,149.1 L299.0,151.2 L304.0,152.5 L309.0,153.0 L314.0,152.6 L319.0,151.4 L324.0,149.5 L329.0,147.0 L334.0,144.3 L339.0,141.5 L344.0,139.0 L349.0,136.9 L354.0,135.6 L359.0,135.0 L364.0,135.3 L369.0,136.5 L374.0,138.4"/><path class="e" pathLength="1" d="M76,166 V194" data-draw="2 2.2"/><circle class="k" r="5" data-flow="2.12 2.4" data-path="M76,166 V194"/>
+<g data-in="2.1 2.45"><rect class="n" x="12" y="194" width="128" height="108" rx="10"/><text class="t" x="76" y="215" text-anchor="middle">Neural network</text><path class="e et" d="M38,237 L64,231"/><path class="e et" d="M38,237 L64,251"/><path class="e et" d="M38,237 L64,271"/><path class="e et" d="M38,237 L64,291"/><path class="e et" d="M38,261 L64,231"/><path class="e et" d="M38,261 L64,251"/><path class="e et" d="M38,261 L64,271"/><path class="e et" d="M38,261 L64,291"/><path class="e et" d="M38,285 L64,231"/><path class="e et" d="M38,285 L64,251"/><path class="e et" d="M38,285 L64,271"/><path class="e et" d="M38,285 L64,291"/><path class="e et" d="M64,231 L90,237"/><path class="e et" d="M64,231 L90,261"/><path class="e et" d="M64,231 L90,285"/><path class="e et" d="M64,251 L90,237"/><path class="e et" d="M64,251 L90,261"/><path class="e et" d="M64,251 L90,285"/><path class="e et" d="M64,271 L90,237"/><path class="e et" d="M64,271 L90,261"/><path class="e et" d="M64,271 L90,285"/><path class="e et" d="M64,291 L90,237"/><path class="e et" d="M64,291 L90,261"/><path class="e et" d="M64,291 L90,285"/><path class="e et" d="M90,237 L116,261"/><path class="e et" d="M90,261 L116,261"/><path class="e et" d="M90,285 L116,261"/><circle class="a" cx="38" cy="237" r="4.5"/><circle class="a" cx="38" cy="261" r="4.5"/><circle class="a" cx="38" cy="285" r="4.5"/><circle class="a" cx="64" cy="231" r="4.5"/><circle class="a" cx="64" cy="251" r="4.5"/><circle class="a" cx="64" cy="271" r="4.5"/><circle class="a" cx="64" cy="291" r="4.5"/><circle class="a" cx="90" cy="237" r="4.5"/><circle class="a" cx="90" cy="261" r="4.5"/><circle class="a" cx="90" cy="285" r="4.5"/><circle class="a" cx="116" cy="261" r="4.5"/></g><path class="e" pathLength="1" d="M140,248 H164" data-draw="2.35 2.5"/><circle class="k" r="5" data-flow="2.44 2.65" data-path="M140,248 H164"/>
+<g data-in="2.4 2.6"><rect class="n" x="164" y="194" width="224" height="108" rx="10"/><text class="t" x="178" y="215" text-anchor="start">Soil moisture</text><path class="e et" d="M178,290 H376"/></g>
+<g data-in="4.15 4.4"><rect class="as" x="178" y="232" width="198" height="28" rx="4"/></g><path class="l" pathLength="1" data-draw="2.5 2.75" d="M178,240 C194,256 202,262 212,244 S240,252 256,254 S274,242 284,246"/><path class="e tr" d="M284,226 V290" data-in="2.65 2.8"/><path class="l ls" pathLength="1" data-draw="2.7 2.97" d="M284,246 C310,256 338,274 376,282"/><path class="e" pathLength="1" d="M48,330 V302" data-draw="3.1 3.3"/><circle class="k" r="5" data-flow="3.22 3.5" data-path="M48,330 V302"/><circle class="k" r="5" data-flow="3.5 3.85" data-path="M48,330 V302"/><path class="e" pathLength="1" d="M104,302 V330" data-draw="3.3 3.5"/><circle class="k" r="5" data-flow="3.42 3.7" data-path="M104,302 V330"/><circle class="k" r="5" data-flow="3.65 3.98" data-path="M104,302 V330"/>
+<g data-in="3 3.25"><rect class="n" x="12" y="330" width="228" height="98" rx="10"/><text class="t" x="26" y="351" text-anchor="start">Evolutionary optimiser</text></g>
+<g data-in="3.2 3.4"><circle class="mu" cx="38" cy="367" r="5"/><circle class="mu" cx="63" cy="367" r="2"/><circle class="mu" cx="88" cy="367" r="6"/><circle class="mu" cx="113" cy="367" r="3"/><circle class="mu" cx="138" cy="367" r="5"/><circle class="mu" cx="163" cy="367" r="6"/><circle class="mu" cx="188" cy="367" r="2"/><circle class="mu" cx="213" cy="367" r="5"/></g>
+<g data-in="3.38 3.58"><circle class="mu" cx="38" cy="383" r="2"/><circle class="mu" cx="63" cy="383" r="6"/><circle class="mu" cx="88" cy="383" r="4"/><circle class="mu" cx="113" cy="383" r="5"/><circle class="mu" cx="138" cy="383" r="2"/><circle class="mu" cx="163" cy="383" r="3"/><circle class="mu" cx="188" cy="383" r="6"/><circle class="mu" cx="213" cy="383" r="4"/></g>
+<g data-in="3.56 3.76"><circle class="mu" cx="38" cy="399" r="4"/><circle class="mu" cx="63" cy="399" r="3"/><circle class="mu" cx="88" cy="399" r="5"/><circle class="mu" cx="113" cy="399" r="2"/><circle class="mu" cx="138" cy="399" r="4"/><circle class="mu" cx="163" cy="399" r="3"/><circle class="mu" cx="188" cy="399" r="4"/><circle class="mu" cx="213" cy="399" r="2"/></g><rect class="as" x="22" y="407" width="208" height="16" rx="8" data-in="4 4.2"/>
+<g data-in="3.74 3.94"><circle class="a" cx="38" cy="415" r="3"/><circle class="a" cx="63" cy="415" r="2"/><circle class="a" cx="88" cy="415" r="4"/><circle class="a" cx="113" cy="415" r="2"/><circle class="a" cx="138" cy="415" r="3"/><circle class="a" cx="163" cy="415" r="2"/><circle class="a" cx="188" cy="415" r="3"/><circle class="a" cx="213" cy="415" r="2"/></g>
+<g data-in="3.05 3.4"><rect class="n" x="268" y="330" width="120" height="42" rx="10"/><text class="t" x="328.0" y="356.0" text-anchor="middle">Rain forecast</text></g><path class="e" pathLength="1" d="M268,351 H240" data-draw="3.25 3.48"/><circle class="k" r="5" data-flow="3.39 3.7" data-path="M268,351 H240"/><path class="e" pathLength="1" d="M240,407 H268" data-draw="4.05 4.22"/><circle class="k" r="5" data-flow="4.16 4.4" data-path="M240,407 H268"/>
+<g data-in="4.25 4.5"><rect class="a" x="268" y="386" width="120" height="42" rx="10"/><text class="w" x="328" y="412" text-anchor="middle">Best plan</text></g><path class="l" pathLength="1" data-draw="4.45 4.95" d="M284,246 C296,250 302,256 314,252 S328,238 340,240 S360,254 376,248"/>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Collect</strong><span>Field sensors and weather stations provide soil, water-flow and weather data.</span></li>
+                      <li><strong>Prepare</strong><span>The data is cleaned and prepared to train the models.</span></li>
+                      <li><strong>Predict</strong><span>Deep neural networks learn to predict future soil moisture.</span></li>
+                      <li><strong>Optimise</strong><span>An evolutionary algorithm tests irrigation plans with the model and the rain forecast.</span></li>
+                      <li><strong>Recommend</strong><span>A web service supports decisions on how much to irrigate.</span></li>
+                    </ol>
+                </div>
+                </div>
+                <p class="system-desc">Built a soil-moisture prediction system with <strong>deep neural networks</strong>, using field-sensor and weather data, for my Master's thesis with an agri-food company. Also developed an <strong>evolutionary optimiser</strong>, available as a web service, that uses these predictions and the rain forecast to find the best irrigation plan and help save resources.</p>
+              </article>
+
+              <article class="system" id="infrastructure">
+                <div class="system-stage">
+                <header class="system-head">
+                  <h4>BDSLab infrastructure</h4>
+                  <span class="project-tag">Servers · DevOps · GPU</span>
+                </header>
+                <div class="system-view">
+                  <div class="system-figure">
+<svg viewBox="0 0 400 440" role="img" aria-label="GitLab with CI/CD is connected to a Docker Registry, which supplies several servers. The DGX is one more server. Users reach each server through its own Nginx reverse proxy. A NAS connected to the servers stores datasets and backups.">
+<clipPath id="infra-live-1"><rect x="20" y="222" width="72" height="80"/></clipPath><clipPath id="infra-live-2"><rect x="116" y="222" width="72" height="80"/></clipPath><clipPath id="infra-live-3"><rect x="212" y="222" width="72" height="80"/></clipPath><clipPath id="infra-live-4"><rect x="308" y="222" width="72" height="80"/></clipPath><rect class="n" x="12" y="12" width="116" height="100" rx="10"/><text class="t" x="70" y="36" text-anchor="middle">GitLab CI/CD</text><circle class="as" cx="34" cy="76" r="11"/><path class="i" pathLength="1" data-draw="0.15 0.33" d="M29,76 l3.500,3.500 l6.500,-7"/><path class="e" pathLength="1" d="M45,76 H59" data-draw="0.3 0.48"/><circle class="as" cx="70" cy="76" r="11"/><path class="i" pathLength="1" data-draw="0.40 0.58" d="M65,76 l3.500,3.500 l6.500,-7"/><path class="e" pathLength="1" d="M81,76 H95" data-draw="0.55 0.73"/><circle class="as" cx="106" cy="76" r="11"/><path class="i" pathLength="1" data-draw="0.65 0.83" d="M101,76 l3.500,3.500 l6.500,-7"/><path class="e" pathLength="1" d="M128,76 H140" data-draw="1 1.15"/><circle class="k" r="5" data-flow="1.09 1.3" data-path="M128,76 H140"/>
+<g data-in="1.1 1.35"><rect class="n" x="140" y="12" width="128" height="100" rx="10"/><text class="t" x="204" y="36" text-anchor="middle">Docker Registry</text></g><rect class="a" x="158" y="56" width="20" height="16" rx="3" data-in="1.3 1.42"/><rect class="a" x="182" y="56" width="20" height="16" rx="3" data-in="1.37 1.49"/><rect class="a" x="206" y="56" width="20" height="16" rx="3" data-in="1.44 1.56"/><rect class="a" x="230" y="56" width="20" height="16" rx="3" data-in="1.51 1.63"/><rect class="a" x="158" y="76" width="20" height="16" rx="3" data-in="1.58 1.7"/><rect class="a" x="182" y="76" width="20" height="16" rx="3" data-in="1.65 1.77"/><rect class="a" x="206" y="76" width="20" height="16" rx="3" data-in="1.72 1.84"/><rect class="as" x="230" y="76" width="20" height="16" rx="3" data-in="1.79 1.91"/>
+<g data-in="2.3 2.55"><rect class="n" x="12" y="156" width="88" height="190" rx="10"/><text class="t" x="56" y="179" text-anchor="middle">Server 1</text><rect class="a" x="22" y="192" width="20" height="16" rx="3"/><rect class="a" x="46" y="192" width="20" height="16" rx="3"/><rect class="a" x="70" y="192" width="20" height="16" rx="3"/>
+<g clip-path="url(#infra-live-1)">
+<g data-stream="0 1 72"><path class="l l2" d="M20,257.5 L23,253.7 L26,256.8 L29,258.3 L32,254.6 L35,252.5 L38,259.1 L41,270.0 L44,274.3 L47,269.7 L50,264.4 L53,264.8 L56,266.5 L59,261.5 L62,251.9 L65,248.0 L68,254.1 L71,262.6 L74,264.9 L77,262.8 L80,264.9 L83,272.0 L86,274.9 L89,268.0 L92,257.5 L95,253.7 L98,256.8 L101,258.3 L104,254.6 L107,252.5 L110,259.1 L113,270.0 L116,274.3 L119,269.7 L122,264.4 L125,264.8 L128,266.5 L131,261.5 L134,251.9 L137,248.0 L140,254.1 L143,262.6 L146,264.9 L149,262.8 L152,264.9 L155,272.0 L158,274.9 L161,268.0 L164,257.5"/></g></g></g><path class="e" pathLength="1" d="M204,112 V126 H40 V156" data-draw="2.0 2.35"/><circle class="k" r="5" data-flow="2.15 2.6" data-path="M204,112 V126 H40 V156"/>
+<g data-in="2.42 2.67"><rect class="n" x="108" y="156" width="88" height="190" rx="10"/><text class="t" x="152" y="179" text-anchor="middle">Server 2</text><rect class="a" x="118" y="192" width="20" height="16" rx="3"/><rect class="a" x="142" y="192" width="20" height="16" rx="3"/><rect class="a" x="166" y="192" width="20" height="16" rx="3"/>
+<g clip-path="url(#infra-live-2)">
+<g data-stream="0 1 72"><path class="l l2" d="M116,256.7 L119,259.3 L122,262.6 L125,261.4 L128,255.4 L131,249.3 L134,248.5 L137,253.5 L140,259.6 L143,261.4 L146,258.4 L149,255.1 L152,256.7 L155,263.6 L158,270.8 L161,273.1 L164,269.7 L167,265.3 L170,265.0 L173,269.4 L176,273.9 L179,273.1 L182,266.7 L185,259.4 L188,256.7 L191,259.3 L194,262.6 L197,261.4 L200,255.4 L203,249.3 L206,248.5 L209,253.5 L212,259.6 L215,261.4 L218,258.4 L221,255.1 L224,256.7 L227,263.6 L230,270.8 L233,273.1 L236,269.7 L239,265.3 L242,265.0 L245,269.4 L248,273.9 L251,273.1 L254,266.7 L257,259.4 L260,256.7"/></g></g></g><path class="e" pathLength="1" d="M204,112 V126 H136 V156" data-draw="2.1 2.47"/><circle class="k" r="5" data-flow="2.25 2.72" data-path="M204,112 V126 H136 V156"/>
+<g data-in="2.54 2.79"><rect class="n" x="204" y="156" width="88" height="190" rx="10"/><text class="t" x="248" y="179" text-anchor="middle">Server 3</text><rect class="a" x="214" y="192" width="20" height="16" rx="3"/><rect class="a" x="238" y="192" width="20" height="16" rx="3"/><rect class="a" x="262" y="192" width="20" height="16" rx="3"/>
+<g clip-path="url(#infra-live-3)">
+<g data-stream="0 1 72"><path class="l l2" d="M212,254.0 L215,248.1 L218,259.2 L221,267.4 L224,265.9 L227,270.1 L230,271.9 L233,258.7 L236,249.9 L239,256.1 L242,259.2 L245,259.4 L248,270.0 L251,275.9 L254,264.8 L257,256.6 L260,258.1 L263,253.9 L266,252.1 L269,265.3 L272,274.1 L275,267.9 L278,264.8 L281,264.6 L284,254.0 L287,248.1 L290,259.2 L293,267.4 L296,265.9 L299,270.1 L302,271.9 L305,258.7 L308,249.9 L311,256.1 L314,259.2 L317,259.4 L320,270.0 L323,275.9 L326,264.8 L329,256.6 L332,258.1 L335,253.9 L338,252.1 L341,265.3 L344,274.1 L347,267.9 L350,264.8 L353,264.6 L356,254.0"/></g></g></g><path class="e" pathLength="1" d="M204,112 V126 H232 V156" data-draw="2.2 2.59"/><circle class="k" r="5" data-flow="2.35 2.84" data-path="M204,112 V126 H232 V156"/>
+<g data-in="2.66 2.91"><rect class="n" x="300" y="156" width="88" height="190" rx="10"/><text class="t" x="344" y="179" text-anchor="middle">DGX</text><rect class="a" x="310" y="192" width="20" height="16" rx="3"/><rect class="a" x="334" y="192" width="20" height="16" rx="3"/><rect class="a" x="358" y="192" width="20" height="16" rx="3"/>
+<g clip-path="url(#infra-live-4)">
+<g data-stream="0 1 72"><path class="l l2" d="M308,234.5 L311,228.2 L314,233.1 L317,238.7 L320,234.1 L323,230.1 L326,237.2 L329,244.6 L332,241.6 L335,238.6 L338,246.1 L341,253.3 L344,249.5 L347,245.1 L350,250.9 L353,256.0 L356,249.9 L359,243.2 L362,246.8 L365,250.0 L368,242.4 L371,234.8 L374,237.9 L377,241.4 L380,234.5 L383,228.2 L386,233.1 L389,238.7 L392,234.1 L395,230.1 L398,237.2 L401,244.6 L404,241.6 L407,238.6 L410,246.1 L413,253.3 L416,249.5 L419,245.1 L422,250.9 L425,256.0 L428,249.9 L431,243.2 L434,246.8 L437,250.0 L440,242.4 L443,234.8 L446,237.9 L449,241.4 L452,234.5"/></g></g></g><path class="e" pathLength="1" d="M204,112 V126 H328 V156" data-draw="2.3 2.71"/><circle class="k" r="5" data-flow="2.45 2.96" data-path="M204,112 V126 H328 V156"/>
+<g data-in="3 3.35"><rect class="n" x="12" y="384" width="376" height="42" rx="10"/><text class="t" x="200.0" y="410.0" text-anchor="middle">Users</text></g>
+<g data-in="3.15 3.37"><rect class="a" x="20" y="312" width="72" height="24" rx="6"/><text class="w" x="56" y="328.5" text-anchor="middle">Nginx</text></g><path class="e" pathLength="1" d="M56,384 V336" data-draw="3.25 3.44"/><circle class="k" r="5" data-flow="3.36 3.63" data-path="M56,384 V336"/>
+<g data-in="3.27 3.49"><rect class="a" x="116" y="312" width="72" height="24" rx="6"/><text class="w" x="152" y="328.5" text-anchor="middle">Nginx</text></g><path class="e" pathLength="1" d="M152,384 V336" data-draw="3.37 3.56"/><circle class="k" r="5" data-flow="3.48 3.75" data-path="M152,384 V336"/>
+<g data-in="3.39 3.61"><rect class="a" x="212" y="312" width="72" height="24" rx="6"/><text class="w" x="248" y="328.5" text-anchor="middle">Nginx</text></g><path class="e" pathLength="1" d="M248,384 V336" data-draw="3.49 3.68"/><circle class="k" r="5" data-flow="3.6 3.87" data-path="M248,384 V336"/>
+<g data-in="3.51 3.73"><rect class="a" x="308" y="312" width="72" height="24" rx="6"/><text class="w" x="344" y="328.5" text-anchor="middle">Nginx</text></g><path class="e" pathLength="1" d="M344,384 V336" data-draw="3.61 3.8"/><circle class="k" r="5" data-flow="3.72 3.99" data-path="M344,384 V336"/>
+<g data-in="4 4.25"><rect class="n" x="280" y="12" width="108" height="100" rx="10"/><text class="t" x="334" y="36" text-anchor="middle">NAS</text></g>
+<g data-in="4.2 4.4"><rect class="as" x="290" y="48" width="88" height="23" rx="5"/><circle class="a" cx="302" cy="59.5" r="4"/><text class="s" x="313" y="64" text-anchor="start">Datasets</text></g>
+<g data-in="4.35 4.55"><rect class="as" x="290" y="77" width="88" height="23" rx="5"/><circle class="sg" cx="302" cy="88.5" r="4"/><text class="s" x="313" y="93" text-anchor="start">Backups</text></g><path class="l ls l2" pathLength="1" data-draw="4.30 4.60" d="M334,112 V140 H72 V156"/><circle class="k ks" r="5" data-flow="4.45 4.72" data-path="M334,112 V140 H72 V156"/><path class="l ls l2" pathLength="1" data-draw="4.38 4.68" d="M334,112 V140 H168 V156"/><circle class="k ks" r="5" data-flow="4.53 4.8" data-path="M334,112 V140 H168 V156"/><path class="l ls l2" pathLength="1" data-draw="4.46 4.76" d="M334,112 V140 H264 V156"/><circle class="k ks" r="5" data-flow="4.61 4.88" data-path="M334,112 V140 H264 V156"/><path class="l ls l2" pathLength="1" data-draw="4.54 4.84" d="M334,112 V140 H360 V156"/><circle class="k ks" r="5" data-flow="4.69 4.96" data-path="M334,112 V140 H360 V156"/>
+<g data-in="5.05 5.3"><rect class="hl" x="300" y="156" width="88" height="190" rx="10"/></g>
+<g data-in="5.25 5.55">
+<g clip-path="url(#infra-live-4)">
+<g data-stream="0 1 72"><path class="l ls l2" d="M308,267.7 L311,272.3 L314,271.6 L317,274.4 L320,274.6 L323,262.2 L326,276.0 L329,289.1 L332,288.2 L335,289.8 L338,276.7 L341,278.8 L344,288.3 L347,274.6 L350,268.7 L353,263.4 L356,265.6 L359,284.7 L362,280.0 L365,276.1 L368,283.6 L371,284.4 L374,295.1 L377,286.4 L380,267.7 L383,272.3 L386,271.6 L389,274.4 L392,274.6 L395,262.2 L398,276.0 L401,289.1 L404,288.2 L407,289.8 L410,276.7 L413,278.8 L416,288.3 L419,274.6 L422,268.7 L425,263.4 L428,265.6 L431,284.7 L434,280.0 L437,276.1 L440,283.6 L443,284.4 L446,295.1 L449,286.4 L452,267.7"/></g></g></g>
+</svg>
+                    </div>
+                  <ol class="system-steps">
+                      <li><strong>Integrate</strong><span>GitLab manages the code and runs the CI/CD pipelines.</span></li>
+                      <li><strong>Package</strong><span>Docker images are stored in the registry.</span></li>
+                      <li><strong>Deploy</strong><span>The services run on several servers, including the DGX.</span></li>
+                      <li><strong>Route</strong><span>Each server has its own Nginx reverse proxy, which routes requests to its services.</span></li>
+                      <li><strong>Store</strong><span>The NAS stores datasets and backups.</span></li>
+                      <li><strong>Compute</strong><span>The DGX is one more server, with GPU power for demanding workloads.</span></li>
+                    </ol>
+                </div>
+                </div>
+                <p class="system-desc">Member of the team that maintains BDSLab's infrastructure: <strong>GitLab</strong> with CI/CD, a <strong>Docker Registry</strong>, several servers, each with its own <strong>Nginx</strong> reverse proxy and including a <strong>DGX</strong>, and a <strong>NAS</strong> for datasets and backups.</p>
+              </article>
+              </div>
+              </div>
+              <p class="systems-intro">The diagrams are simplified and their scores, charts and priorities are illustrative.</p>
+            </div>
           </div>
         </li>
       </ol>
     </div>
   </section>
 
-  <section class="section" id="education">
+  <section class="section section-alt" id="education">
     <div class="container">
-      <h2 class="section-title"><span class="tag">03</span>Education</h2>
+      <h2 class="section-title">Education</h2>
       <ol class="timeline">
         <li class="timeline-item">
           <div class="timeline-marker"></div>
@@ -169,13 +665,13 @@
     </div>
   </section>
 
-  <section class="section section-alt" id="skills">
+  <section class="section" id="skills">
     <div class="container">
-      <h2 class="section-title"><span class="tag">04</span>Skills</h2>
+      <h2 class="section-title">Skills</h2>
       <div class="skills-grid">
         <div class="skills-card">
           <h3>Programming</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Python</li>
             <li>Java</li>
             <li>JavaScript</li>
@@ -186,7 +682,7 @@
         </div>
         <div class="skills-card">
           <h3>Web &amp; APIs</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Django</li>
             <li>FastAPI</li>
             <li>.NET</li>
@@ -197,7 +693,7 @@
         </div>
         <div class="skills-card">
           <h3>Mobile</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Android (Java)</li>
             <li>React Native</li>
             <li>Expo</li>
@@ -207,7 +703,7 @@
         </div>
         <div class="skills-card">
           <h3>Databases</h3>
-          <ul class="pill-list">
+          <ul>
             <li>PostgreSQL</li>
             <li>MySQL</li>
             <li>MongoDB</li>
@@ -216,7 +712,7 @@
         </div>
         <div class="skills-card">
           <h3>Machine Learning</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Keras</li>
             <li>scikit-learn</li>
             <li>Robustness &amp; fairness</li>
@@ -225,7 +721,7 @@
         </div>
         <div class="skills-card">
           <h3>Blockchain</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Ethereum</li>
             <li>Solidity</li>
             <li>web3.py</li>
@@ -234,7 +730,7 @@
         </div>
         <div class="skills-card">
           <h3>Systems &amp; DevOps</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Linux</li>
             <li>Windows Server</li>
             <li>macOS</li>
@@ -248,7 +744,7 @@
         </div>
         <div class="skills-card">
           <h3>Regulation &amp; Quality</h3>
-          <ul class="pill-list">
+          <ul>
             <li>GAMP 5</li>
             <li>EU-GMP</li>
             <li>ALCOA+</li>
@@ -261,7 +757,7 @@
         </div>
         <div class="skills-card">
           <h3>Methodologies</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Agile / Scrum</li>
             <li>TDD</li>
             <li>BDD</li>
@@ -270,93 +766,27 @@
         </div>
         <div class="skills-card">
           <h3>Game Development</h3>
-          <ul class="pill-list">
+          <ul>
             <li>Unity</li>
             <li>Godot</li>
           </ul>
         </div>
         <div class="skills-card">
           <h3>Languages</h3>
-          <ul class="plain-list">
+          <ul>
             <li>Spanish — Native</li>
             <li>Valencian — C1</li>
-            <li>English — B2 (First Certificate in English)</li>
+            <li>English — C1</li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="projects">
-    <div class="container">
-      <h2 class="section-title"><span class="tag">05</span>Projects</h2>
-
-      <div class="projects-grid">
-        <article class="project-card">
-          <span class="project-tag">European Commission · 2024–2026</span>
-          <h3>QUANTUM — HealthData@EU</h3>
-          <p>Data quality, utility and organisational-maturity labelling tool for the European
-          Health Data Space (EHDS Article 78).</p>
-          <a class="project-link" href="https://doi.org/10.1093/eurpub/ckag009" target="_blank" rel="noopener">Related paper — Eur. J. Public Health (2026) ↗</a>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">AEI · 2024–2026</span>
-          <h3>KINEMAI</h3>
-          <p>Robustness, fairness and dataset-shift monitoring framework for trustworthy
-          clinical AI (ShinAI-Agent), aligned with the EU AI Act.</p>
-          <a class="project-link" href="https://doi.org/10.3233/SHTI251537" target="_blank" rel="noopener">Related paper — EFMI STC (2025) ↗</a>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">AEI · 2023–2024</span>
-          <h3>MagicA</h3>
-          <p>Regulatory-aware digital quality-control system for hospital pharmacy compounding,
-          with Ethereum-backed data originality, deployed and validated at Hospital Dr. Peset (Valencia).</p>
-          <a class="project-link" href="https://doi.org/10.3233/SHTI250622" target="_blank" rel="noopener">Related paper — MIE (2025) ↗</a>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">CHIST-ERA · AEI · 2019–2022</span>
-          <h3>SPuMoNI</h3>
-          <p>DIALCOA data-quality and integrity assessment system for pharmaceutical
-          manufacturing, validated in a real CMO under EU-GMP standards, with an Ethereum-based
-          layer for data originality.</p>
-          <a class="project-link" href="https://doi.org/10.1016/j.bdr.2020.100172" target="_blank" rel="noopener">Related paper — Big Data Research (2021) ↗</a>
-          <a class="project-link" href="https://doi.org/10.1007/s12247-023-09748-z" target="_blank" rel="noopener">Related paper — J. Pharm. Innovation (2023) ↗</a>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">SES-CV · GVA · Omda CoordCom</span>
-          <h3>DeepEMC2 — 112 emergency calls</h3>
-          <p>Predictive AI model integrated into the 112 CoordCom platform of the Valencian
-          Emergency Medical Service to prioritise the review of medical emergency calls.</p>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">AEI · GVA · mHealth</span>
-          <h3>lalaby</h3>
-          <p>Android sensing app to monitor quality of life through phone sensors and integrated
-          questionnaires — Lung (100 patients), Glioblastoma (20 patients) and ruralLife (500 older adults).</p>
-          <a class="project-link" href="https://doi.org/10.3390/ijerph16030461" target="_blank" rel="noopener">Related paper — IJERPH (2019) ↗</a>
-          <a class="project-link" href="https://doi.org/10.1080/10447318.2022.2121561" target="_blank" rel="noopener">Related paper — Int. J. Human–Computer Interaction (2024) ↗</a>
-          <a class="project-link" href="https://doi.org/10.2196/89765" target="_blank" rel="noopener">Related paper — JMIR Formative Research (2026) ↗</a>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">Horizon Europe · Urban health</span>
-          <h3>diti — HORUS</h3>
-          <p>Cross-platform React Native / Expo app (iOS &amp; Android) with custom native modules for
-          passive sensing and questionnaires, monitoring HORUS project participants.</p>
-        </article>
-        <article class="project-card">
-          <span class="project-tag">Technology transfer</span>
-          <h3>Agri-food predictive models</h3>
-          <p>Development of predictive models for the agri-food sector.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
   <section class="section section-alt" id="publications">
     <div class="container">
-      <h2 class="section-title"><span class="tag">06</span>Publications</h2>
-      <p class="pub-intro">10 publications · 140+ citations · h-index 4 (OpenAlex/Crossref, Nov. 2026).
-        Full list on <a href="https://scholar.google.com/citations?user=Y5QdZnwAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a></p>
+      <h2 class="section-title">Publications</h2>
+      <p class="pub-intro">7 journal articles · 9 conference contributions · 230 citations · h-index 5 · i10-index 5 (<a href="https://scholar.google.com/citations?user=Y5QdZnwAAAAJ" target="_blank" rel="noopener">Google Scholar ↗</a>, Dec. 2026)</p>
 
       <h3 class="pub-group">First author</h3>
       <ol class="pub-list">
@@ -366,14 +796,20 @@
       </ol>
 
       <h3 class="pub-group">Co-author</h3>
-      <ol class="pub-list">
-        <li><a href="https://doi.org/10.2196/89765" target="_blank" rel="noopener">Digital Phenotyping and Noninvasive Quality-of-Life Monitoring in Glioblastoma: Feasibility and Usability Study of the Lalaby-Glio App</a><span class="pub-venue">JMIR Formative Research, 2026</span></li>
-        <li><a href="https://doi.org/10.3233/SHTI250622" target="_blank" rel="noopener">Customising a Digital Solution to Ensure Data Integrity in Hospital Pharmacy Formulation and Dispensing Processes</a><span class="pub-venue">MIE 2025, Stud Health Technol Inform</span></li>
-        <li><a href="https://doi.org/10.1080/10447318.2022.2121561" target="_blank" rel="noopener">Testing Lung Cancer Patients' and Oncologists' Experience with the Lalaby App for Monitoring the Quality of Life through Mobile Sensors and Integrated Questionnaires</a><span class="pub-venue">International Journal of Human–Computer Interaction, 2024</span></li>
-        <li><a href="https://doi.org/10.1007/s12247-023-09748-z" target="_blank" rel="noopener">Blockchain for Data Originality in Pharma Manufacturing</a><span class="pub-venue">Journal of Pharmaceutical Innovation, 2023</span></li>
-        <li><a href="https://doi.org/10.1016/j.jtho.2022.07.894" target="_blank" rel="noopener">Use of Lalaby in Lung Cancer Patients to Trace Performance from Phone Sensors and Reported Outcomes Involving Quality of Life</a><span class="pub-venue">Journal of Thoracic Oncology, 2022</span></li>
-        <li><a href="https://doi.org/10.1016/j.bdr.2020.100172" target="_blank" rel="noopener">Smart Pharmaceutical Manufacturing: Ensuring End-to-End Traceability and Data Integrity in Medicine Production</a><span class="pub-venue">Big Data Research, 2021</span></li>
-        <li><a href="https://doi.org/10.3390/ijerph16030461" target="_blank" rel="noopener">Smartphone Sensors for Monitoring Cancer-Related Quality of Life: App Design, EORTC QLQ-C30 Mapping and Feasibility Study in Healthy Subjects</a><span class="pub-venue">International Journal of Environmental Research and Public Health, 2019</span></li>
+      <ol class="pub-list pub-list-compact">
+        <li><a href="https://doi.org/10.1016/j.annonc.2026.08.3056" target="_blank" rel="noopener">An app for digital phenotyping and PROM monitoring in lung cancer patients receiving systemic treatment</a> <span class="pub-venue">Annals of Oncology (ESMO), 2026</span></li>
+        <li><a href="https://doi.org/10.2196/89765" target="_blank" rel="noopener">Digital Phenotyping and Noninvasive Quality-of-Life Monitoring in Glioblastoma: Feasibility and Usability Study of the Lalaby-Glio App</a> <span class="pub-venue">JMIR Formative Research, 2026</span></li>
+        <li><a href="https://doi.org/10.3233/SHTI250622" target="_blank" rel="noopener">Customising a Digital Solution to Ensure Data Integrity in Hospital Pharmacy Formulation and Dispensing Processes</a> <span class="pub-venue">MIE 2025</span></li>
+        <li><span class="pub-title">Lalaby Glio app: digital phenotyping of quality of life in glioblastoma patients</span> <span class="pub-venue">ITACA-WIICT 2025</span></li>
+        <li><span class="pub-title">Lalaby®-Glio: fenotipado digital y monitorización no invasiva de la calidad de vida en pacientes con glioblastoma mediante una app móvil</span> <span class="pub-venue">XVII Symposio GEINO, 2025</span></li>
+        <li><a href="https://doi.org/10.1080/10447318.2022.2121561" target="_blank" rel="noopener">Testing Lung Cancer Patients' and Oncologists' Experience with the Lalaby App for Monitoring the Quality of Life through Mobile Sensors and Integrated Questionnaires</a> <span class="pub-venue">Int. J. Human–Computer Interaction, 2024</span></li>
+        <li><a href="https://doi.org/10.1007/s12247-023-09748-z" target="_blank" rel="noopener">Blockchain for Data Originality in Pharma Manufacturing</a> <span class="pub-venue">J. Pharmaceutical Innovation, 2023</span></li>
+        <li><a href="https://doi.org/10.1016/j.jtho.2022.07.894" target="_blank" rel="noopener">Use of Lalaby in Lung Cancer Patients to Trace Performance from Phone Sensors and Reported Outcomes Involving Quality of Life</a> <span class="pub-venue">J. Thoracic Oncology (IASLC WCLC), 2022</span></li>
+        <li><a href="https://doi.org/10.5334/ijic.ICIC22372" target="_blank" rel="noopener">The Aleph: A Multi-Purpose Clinical Decision Support Platform for Palliative Care Screening</a> <span class="pub-venue">Int. J. Integrated Care (ICIC22), 2022</span></li>
+        <li><a href="https://doi.org/10.3233/SHTI220578" target="_blank" rel="noopener">Towards a Computational Approach for the Assessment of Compliance of ALCOA+ Principles in Pharma Industry</a> <span class="pub-venue">MIE 2022</span></li>
+        <li><span class="pub-title">An artificial intelligence tool to classify emergency medical incidents in real time improves emergency medical dispatch</span> <span class="pub-venue">EENA 2022</span></li>
+        <li><a href="https://doi.org/10.1016/j.bdr.2020.100172" target="_blank" rel="noopener">Smart Pharmaceutical Manufacturing: Ensuring End-to-End Traceability and Data Integrity in Medicine Production</a> <span class="pub-venue">Big Data Research, 2021</span></li>
+        <li><a href="https://doi.org/10.3390/ijerph16030461" target="_blank" rel="noopener">Smartphone Sensors for Monitoring Cancer-Related Quality of Life: App Design, EORTC QLQ-C30 Mapping and Feasibility Study in Healthy Subjects</a> <span class="pub-venue">IJERPH, 2019</span></li>
       </ol>
     </div>
   </section>
@@ -381,7 +817,7 @@
   <section class="section" id="contact">
     <div class="container contact-grid">
       <div>
-        <h2 class="section-title"><span class="tag">07</span>Contact</h2>
+        <h2 class="section-title">Contact</h2>
         <p class="contact-lead">Interested in a project, a collaboration, or an opportunity? Send me a message on LinkedIn.</p>
       </div>
       <ul class="contact-list">
@@ -396,6 +832,10 @@
         <li>
           <span class="contact-label">Google Scholar</span>
           <a href="https://scholar.google.com/citations?user=Y5QdZnwAAAAJ" target="_blank" rel="noopener">Publications &amp; citations</a>
+        </li>
+        <li>
+          <span class="contact-label">ORCID</span>
+          <a href="https://orcid.org/0000-0003-1843-9209" target="_blank" rel="noopener">0000-0003-1843-9209</a>
         </li>
         <li>
           <span class="contact-label">Location</span>
@@ -414,6 +854,7 @@
   </div>
 </footer>
 
-<script src="js/script.js"></script>
+<script src="js/es.js?v=b1b76bc5"></script>
+<script src="js/script.js?v=85ce4e54"></script>
 </body>
 </html>
